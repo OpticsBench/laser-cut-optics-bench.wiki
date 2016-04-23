@@ -44,5 +44,7 @@ The intent is that a highschool or other group that has access to a laser cutter
 Set out holders, grab a handful of component rings, and quickly run an experiment.
 
 [[Description of Components]]
+
 [[Experiment Resources]]
+
 [[Recommended Starting Optics Kit]]
