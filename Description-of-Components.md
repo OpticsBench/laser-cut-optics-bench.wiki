@@ -1,5 +1,7 @@
 # Description of Components
 
+[[Home]]
+
 ## Base Plate
 
 While a table top is sufficient to run some experiments, a base plate which holds the components securely and is isolated from the table top helps with adjusting and maintaining the accuracy of the experiment. A steel plate with the holders attached using press fit neodymium magnets in the holder feet. Sorbothane feet, which are cheap and readily available (e.g. used for vibration isolation for turntables), are placed under the baseplate. 
