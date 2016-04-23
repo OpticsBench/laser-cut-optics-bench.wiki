@@ -1,5 +1,7 @@
 ## DETAILS
 
+[[Home]]
+
 To do optics experiments you need a way to hold the components (lenses, lasers, gratings, and whatnot) at a particular height and particular orientation. For example, a laser holder will need a way to adjust the "aim" of the laser up/down and left/right so that the beam lines up with the optical axis of the other components.
 
 Existing holders are usually complex, and therefore expensive.
