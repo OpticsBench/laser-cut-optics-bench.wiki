@@ -21,6 +21,8 @@ Spring mount filter holder accommodates circular or rectangular filters or [[tes
 The standard mirror mount consists of a standard ring mount with a mirror glued to the ring.
 The piezo mirror mount consists of XXX to allow for fine adjustments of the mirror position, such as in interferometry experiments.
 
+![Lens Holder in clear acrylic]( laser-cut-optics-bench/Lens Holder.png )
+
 ## Mirror mount
 
 The standard mirror mount consists of a standard ring mount with a mirror glued to the ring.
