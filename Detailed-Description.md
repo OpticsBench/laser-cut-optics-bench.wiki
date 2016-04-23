@@ -12,7 +12,7 @@ It's meant as a low-cost teaching tool for high-schools and home experimenters.
 
 Although inexpensive, the system can make variety of interesting and subtle optical setups, such as:
 
-* [[Laser Interferometry]]
+* [Laser Interferometry](https://en.wikipedia.org/wiki/Interferometry)
 * Design and development of different lens systems
 * Measure the speed of light
 * Measurements of lens type and focal point
