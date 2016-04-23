@@ -14,7 +14,7 @@ The component holders are snapped to the baseplate with neodymium magnets.
 
 ## Filter mount
 
-Spring mount filter holder accommodates circular or rectangular filters or test targets up to 45mm in width with a 40mm clear aperture.
+Spring mount filter holder accommodates circular or rectangular filters or [[test targets]] up to 45mm in width with a 40mm clear aperture.
 
 ## Lens mount
 
