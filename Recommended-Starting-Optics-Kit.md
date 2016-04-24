@@ -1,6 +1,6 @@
 # Recommended Starting Optics Kit
 
-[[Home]]
+Back to [[Home]]
 
 The following list of holders and mounts make a good start toward a hobbyist or educational optical bench:
 
