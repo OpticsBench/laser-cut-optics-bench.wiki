@@ -40,8 +40,6 @@ The polarizer mount consists of two rings: the inner ring is attached to the Com
 
 The outer ring is engraved at 5 degree increments for ease of measurement.
 
-## Optical Window mount
-
 ## Iris Diaphragm mount
 
 Depth of field or effective focus range is the distance between the nearest and farthest acceptably sharp objects in a scene. While a lens has perfect focus at only one distance, the sharpness falls off gradually on either side. Depth of field is subjective and based on whether the change in focus is perceptible or not.
