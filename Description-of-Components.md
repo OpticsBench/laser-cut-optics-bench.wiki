@@ -30,7 +30,6 @@ The piezo mirror mount consists of XXX to allow for fine adjustments of the mirr
 
 ![Prototype Mirror mount]( https://raw.githubusercontent.com/OpticsBench/laser-cut-optics-bench/master/images/Mirror-mount.png )
 
-
 ## Prism mount
 
 ## Polarizer mount
@@ -55,7 +54,15 @@ One common iris diaphragm is the pinhole which creates an infinite depth of fiel
 
 A reticle is a clear device with cross-hairs used for aligning the optical path.
 
+![Reticle Examples](https://raw.githubusercontent.com/OpticsBench/laser-cut-optics-bench/master/images/384px-Reticles_vector.png)
+
+Image By Jellocube27 at English Wikipedia - Transferred from en.wikipedia to Commons by Nandhp., Public Domain, https://commons.wikimedia.org/w/index.php?curid=6951396
+
 ## Eyepiece mount
+
+*WARNING: NEVER look into a laser beam, especially with an eyepiece.*
+
+The eyepiece mount holds a microscope eyepiece (23mm outer diameter).
 
 ## Laser mount
 
