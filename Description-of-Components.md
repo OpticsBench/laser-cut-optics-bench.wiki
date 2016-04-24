@@ -4,7 +4,7 @@ Back to [[Home]]
 
 Next [[Experiment Resources]]
 
-Previous [[Description of Components]]
+Previous [[Detailed Description]]
 
 ## Base Plate
 
