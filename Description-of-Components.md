@@ -16,6 +16,8 @@ Lasercut component holders are used to attach the various mounts. The mounts con
 
 The component holders are snapped to the baseplate with neodymium magnets.
 
+![Lens Holder in clear acrylic]( https://raw.githubusercontent.com/OpticsBench/laser-cut-optics-bench/master/images/Component-Holder.png )
+
 ## Filter mount
 
 Spring mount filter holder accommodates circular or rectangular filters or [[test targets]] up to 45mm in width with a 40mm clear aperture.
