@@ -13,3 +13,5 @@ This project describes a set of simple optics holders that can be made from comm
 [[Experiment Resources]]
 
 [[Recommended Starting Optics Kit]]
+
+![At the meeting]( https://raw.githubusercontent.com/OpticsBench/laser-cut-optics-bench/master/images/Parts-Is-Parts.png )
