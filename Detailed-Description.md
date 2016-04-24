@@ -34,3 +34,5 @@ Everything will be fully documented here and on GitHub: design and construction 
 The intent is that a highschool or other group that has access to a laser cutter and some hardware can build up an experimenter's "toy chest" of devices, so that setting up and performing an experiment is quick and easy.
 
 Set out holders, grab a handful of component rings, and quickly run an experiment.
+
+![Bounced Laser setup]( https://raw.githubusercontent.com/OpticsBench/laser-cut-optics-bench/master/images/Bounced-Laser.JPG )
