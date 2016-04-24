@@ -1,6 +1,10 @@
 # Description of Components
 
-[[Home]]
+Back to [[Home]]
+
+Next [[Experiment Resources]]
+
+Previous [[Description of Components]]
 
 ## Base Plate
 
