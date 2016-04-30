@@ -4,7 +4,7 @@ If you want to do optics experiments, you'll need a system to hold and aim the v
 
 This project describes a set of simple optics holders that can be made from common hardware and pieces cut using your laser cutter.
 
-![Optics Bench Overview](https://github.com/OpticsBench/laser-cut-optics-bench/blob/master/images/BenchOverview.jpg)
+![Optics Bench Overview](https://github.com/OpticsBench/wiki/images/BenchOverview.jpg)
 
 Sources are DXF files that you can import and cut with most laser software.
 
