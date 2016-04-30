@@ -2,21 +2,21 @@
 
 There are three ways to build this project. Choose one of the following:
 * Adjust and tune your local copy to match your laser
-** The pieces will snap firmly together
-** No glue is needed
-** The kit is easy to adjust and change
-** The hardware can be removed and reused.
-** The system is a joy to work with
+  * The pieces will snap firmly together
+  * No glue is needed
+  * The kit is easy to adjust and change
+  * The hardware can be removed and reused.
+  * The system is a joy to work with
 * Use hot glue and/or epoxy glue
-** The pieces will be permanently fixed
-** It's messy, and takes an extra step
-** The hardware is fixed and can't be changed
-** But the system *does* work
+  * The pieces will be permanently fixed
+  * It's messy, and takes an extra step
+  * The hardware is fixed and can't be changed
+  * But the system *does* work
 * Immediately start laser-cutting
-** The pieces will be loose and wobbly
-** The magnets will keep popping out
-** The screws will be loose and slip in the holders
-** You will be generally frustrated with the results
+  * The pieces will be loose and wobbly
+  * The magnets will keep popping out
+  * The screws will be loose and slip in the holders
+  * You will be generally frustrated with the results
 
 If you choose the third path above, you can skip these introductory notes and go directly to the Getting Started page.
 
