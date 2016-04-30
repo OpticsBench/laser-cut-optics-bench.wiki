@@ -24,7 +24,7 @@ Although inexpensive, the system can make variety of interesting and subtle opti
 * Measuring the [specific rotation](https://en.wikipedia.org/wiki/Specific_rotation) of organic substances
 
 #####Research ideas
-* Design and development of different lens systems
+* Design and development of lens systems
 * The [Michaelson Interferometer](https://en.wikipedia.org/wiki/Michelson_interferometer) as a measurement tool
 
 [[Before You Begin]]
