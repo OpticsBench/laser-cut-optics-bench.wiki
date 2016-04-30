@@ -67,9 +67,9 @@ The rings use 6mm x 6mm rare earth barrel magnets, which are pressed in using pl
 
 The 6mm magnets are thicker than the acrylic on purpose, so that the magnets may be pressed flush with one surface while sticking out about a half a millimeter from the other side. It's sometimes useful to have the magnets extend above the acrylic surface.
 
-1) Place magnet in on jaw of pliers
-2) Align magnet with hole in ring
-3) Press magnet into place with pliers
+1. Place magnet in on jaw of pliers
+2. Align magnet with hole in ring
+3. Press magnet into place with pliers
 
 The magnet should stick firmly in the hole as the pliers are removed. If it comes out with the pliers, or is knocked loose in usage, a drop of hot glue will fix it in place.
 
