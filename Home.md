@@ -11,7 +11,7 @@ Sources are DXF files that you can import and cut with most laser software.
 Although inexpensive, the system can make variety of interesting and subtle optical setups:
 
 #####Simple experiments
-*Show lens type and focal point
+* Show lens type and focal point
 
 #####Intermediate experiments
 * Project an image on a screen
