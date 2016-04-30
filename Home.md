@@ -1,10 +1,43 @@
-Welcome to the laser-cut-optics-bench wiki!
-
-##DESCRIPTION
+##About the optics bench
 
 If you want to do optics experiments, you'll need a system to hold and aim the various components. 
 
-This project describes a set of simple optics holders that can be made from common hardware and pieces cut using a laser cutter.
+This project describes a set of simple optics holders that can be made from common hardware and pieces cut using your laser cutter.
+
+![At the meeting]( https://raw.githubusercontent.com/OpticsBench/laser-cut-optics-bench/master/images/Parts-Is-Parts.png )
+
+Sources are DXF files that you can import and cut with most laser software.
+
+Although inexpensive, the system can make variety of interesting and subtle optical setups:
+
+##Simple experiments
++Show lens type and focal point
+
+##Intermediate experiments
++Project an image on a screen
++A simple telescope
++A simple microscope
+
+##Advanced experiments
++[Michaelson Interferometer](https://en.wikipedia.org/wiki/Michelson_interferometer)
++Measure the speed of light
++Measuring the [specific rotation](https://en.wikipedia.org/wiki/Specific_rotation) of organic substances
+
+##Research ideas
++Design and development of different lens systems
++The [Michaelson Interferometer](https://en.wikipedia.org/wiki/Michelson_interferometer) as a measurement tool
+
+[[Before You Begin]]
+
+[[Getting Started]]
+
+[[Simple experiments]]
+
+[[Intermediate experiments]]
+
+[[Advanced experiments]]
+
+
 
 [[Detailed Description]]
 
@@ -13,5 +46,3 @@ This project describes a set of simple optics holders that can be made from comm
 [[Experiment Resources]]
 
 [[Recommended Starting Optics Kit]]
-
-![At the meeting]( https://raw.githubusercontent.com/OpticsBench/laser-cut-optics-bench/master/images/Parts-Is-Parts.png )
