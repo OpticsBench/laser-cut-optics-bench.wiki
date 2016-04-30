@@ -4,26 +4,26 @@ If you want to do optics experiments, you'll need a system to hold and aim the v
 
 This project describes a set of simple optics holders that can be made from common hardware and pieces cut using your laser cutter.
 
-[[https://github.com/OpticsBench/laser-cut-optics-bench/blob/master/images/BenchOverview|alt=Optics Bench Overview]]
+[[https://github.com/ToolChainGang/laser-cut-optics-bench/blob/master/images/BenchOverview|alt=Optics Bench Overview]]
 
 Sources are DXF files that you can import and cut with most laser software.
 
 Although inexpensive, the system can make variety of interesting and subtle optical setups:
 
-###Simple experiments
+####Simple experiments
 +Show lens type and focal point
 
-###Intermediate experiments
+####Intermediate experiments
 *Project an image on a screen
 *A simple telescope
 *A simple microscope
 
-###Advanced experiments
+####Advanced experiments
 *[Michaelson Interferometer](https://en.wikipedia.org/wiki/Michelson_interferometer)
 *Measure the speed of light
 *Measuring the [specific rotation](https://en.wikipedia.org/wiki/Specific_rotation) of organic substances
 
-###Research ideas
+####Research ideas
 *Design and development of different lens systems
 *The [Michaelson Interferometer](https://en.wikipedia.org/wiki/Michelson_interferometer) as a measurement tool
 
