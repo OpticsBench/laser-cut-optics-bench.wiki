@@ -36,7 +36,9 @@ For small features such as screw holes, the kerf is a substantial fraction of th
 
 For best results, you can modify the cut files to suit your laser setup. When have the correct hole sizes for the magnets and screws, you can simply transfer these measurements to all the files.
 
-Pretty much the only ##How to modify the files
+The easiest way to find the right feature size is to make a test cut. If the hole is too big or too small, adjust the size by 0.1mm and try again.
+
+##How to modify the files
 
 The laser files DXF format, which is pretty universal for laser systems. Many image editing programs can read, modify, and save these types of files.
 
@@ -46,4 +48,11 @@ If you don't already have an image editing program, or if you don't know how to 
 
 The instructions in this section assume you are using Inkscape; if you make changes using another editing program, you'll have to adjust your actions as needed.
 
-##Determining the magnet holes
+##Magnet holes
+
+The optics rings use cylindrical magnets 6mm x 6mm. 
+
+## Screw holes
+
+The holders use 
+
