@@ -2,7 +2,9 @@
 
 If you have git installed, this command will download all the project files:
 
+```
 git clone https://github.com/OpticsBench/laser-cut-optics-bench.git
+```
 
 Git is free, and runs on Windows, Linux, and Mac OSX. You can get it [here](https://git-scm.com/downloads).
 
