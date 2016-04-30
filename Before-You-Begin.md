@@ -3,11 +3,13 @@
 There are three ways to build this project. Choose one of the following:
 <ol type="a">
 <li>Adjust and tune local file copies to match your laser</li>
-* The pieces will snap firmly together
-* No glue is needed
-* The kit is easy to adjust and change
-* The hardware can be removed and reused.
-* The system is a joy to work with
+<ul>
+<li>The pieces will snap firmly together.</li>
+<li>No glue is needed.</li>
+<li>The kit is easy to adjust and change.</li>
+<li>The hardware can be removed and reused.</li>
+<li>The system is a joy to use.</li>
+</ul>
 <li>Use hot glue and/or epoxy glue</li>
 * The pieces will be permanently fixed
 * It's messy, and takes an extra step
