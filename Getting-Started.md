@@ -26,7 +26,7 @@ Calculate
 Download
 ```
 
-*Note:* The speed and power shown above are appropriate for our aging 80-watt cutter. The settings for your specific machine will be different.
+*Note:* The speed and power shown above are for our aging 80-watt cutter. The settings for your laser will be different.
 
 ##Acrylic
 
@@ -48,6 +48,16 @@ Search eBay for "M4 Black Steel Allen Socket Head Screw -button". About $5 for a
 
 
 (*) The tap hole for these two is so close that it doesn't matter which one you use. 
+
+##Threading the screw holes
+
+You will need a 4mm or 10-32 screw tap, these are available at the local hardware store or on eBay.
+
+The holes can be quickly tapped using a screw gun: drill "forward" while holding the acrylic loosely, then drill "backward" to back the tap out again. Takes about 10 seconds per hole.
+
+You can also thread the holes by hand using a tap holder. It's tedious and time consuming, but it does work.
+
+Search eBay for "M4 tap", about $1 each.
 
 ##Magnets
 
