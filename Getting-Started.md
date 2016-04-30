@@ -14,7 +14,7 @@ If you don't have git you can use the [web interface](https://github.com/OpticsB
 
 The design files are are in DXF format, which is the universal format for laser cutters.
 
-You will need to import the designs into your laser cutter software, set the power appropriate to your system, and then cut the pieces.
+You will need to import the designs into your laser cutter software, set the power appropriate to your system, then cut the pieces.
 
 So for example, on our software (LaserCut, by Rabbit Software) the steps would be:
 
@@ -33,7 +33,7 @@ Download
 ##Acrylic
 
 The designs should be cut from 1/4" cast acrylic, with paper backing.
- * The actual thickness (without paper) is 0.022"
+ * The actual thickness (without paper) is 0.22"
  * Cast acrylic cuts much better than extruded acrylic
  * The paper backing generally makes much nicer pieces
 
