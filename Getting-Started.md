@@ -73,3 +73,14 @@ The magnet should stick firmly in the hole as the pliers are removed. If it come
 
 Search eBay for "6 mm magnet cylinder". About $12 for a packet of 50. Consider getting 100, as these are cheaper at the bulk price.
 
+##What should I make?
+
+A good starting kit:
+
+* 6 regular holders
+* 2 clamp holders
+* 1 Laser disc
+* 2 mirrors
+* 1 Target ring
+* 2 Adjustable lens holders
+
