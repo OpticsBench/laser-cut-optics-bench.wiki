@@ -39,16 +39,27 @@ Once the pieces are cut, peel off the paper backing for a perfect piece.
 
 ##Screws
 
-The holders and rings can use either 4mm or 10-32 cap-head screws<sup>*</sup>, 12mm or 1/2 inch long. These are available by the box at the local hardware store, or on eBay. A packet of 50 should be all you need.
+The holders and rings can use either 4mm or 10-32 cap-head screws<sup>*</sup>, 12mm or 1/2 inch long. These are available by the box at the local hardware store, or on eBay. A packet of 50 should be plenty.
 
 The screws should be \[black\] regular steel, which is magnetic, and *not* \[shiny\] stainless steel, which is only slightly magnetic. See the image on right.
 
 
-(Search for "M4 Black Steel Allen Socket Head Screw -button" on ebay. About $5 for a packet of 50. Any length 12mm or over can be used.)
+Search eBay for "M4 Black Steel Allen Socket Head Screw -button". About $5 for a packet of 50. Any length 12mm or over can be used.
 
 
 (*) The tap hole for these two is so close that it doesn't matter which one you use. 
 
 ##Magnets
 
-The rings use 6mm x 6mm rare earth barrel magnets, which 
+The rings use 6mm x 6mm rare earth barrel magnets, which are pressed in using pliers (see image on right).
+
+The 6mm magnets are thicker than the acrylic on purpose, so that the magnets may be pressed flush with one surface while sticking out about a half a millimeter from the other side. It's sometimes useful to have the magnets extend above the acrylic surface.
+
+1) Place magnet in on jaw of pliers
+2) Align magnet with hole in ring
+3) Press magnet into place with pliers
+
+The magnet should stick firmly in the hole as the pliers are removed. If it comes out with the pliers, or is knocked loose in usage, a drop of hot glue will fix it in place.
+
+Search eBay for "6 mm magnet cylinder". About $12 for a packet of 50. Consider getting 100, as these are cheaper at the bulk price.
+
