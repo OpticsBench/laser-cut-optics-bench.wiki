@@ -23,7 +23,7 @@ Although inexpensive, the system can make variety of interesting and subtle opti
 * Measure the speed of light
 * Measuring the [specific rotation](https://en.wikipedia.org/wiki/Specific_rotation) of organic substances
 
-####Research ideas
+#####Research ideas
 * Design and development of different lens systems
 * The [Michaelson Interferometer](https://en.wikipedia.org/wiki/Michelson_interferometer) as a measurement tool
 
