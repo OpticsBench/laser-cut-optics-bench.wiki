@@ -11,15 +11,19 @@ There are three ways to build this project. Choose one of the following:
 <li>The system is a joy to use.</li>
 </ul>
 <li>Use hot glue and/or epoxy glue</li>
-* The pieces will be permanently fixed
-* It's messy, and takes an extra step
-* The hardware is fixed and can't be changed
-* But the system *does* work
+<ul>
+<li>The pieces will be permanently fixed.</li>
+<li>It's messy, and takes an extra step.</li>
+<li>The hardware is fixed and can't be changed.</li>
+<li>But the system *does* work.</li>
+</ul>
 <li>Immediately start laser-cutting</li>
-* The pieces will be loose and wobbly
-* The magnets will keep popping out
-* The screws will be loose and slip in the holders
-* You will be generally frustrated with the results
+<ul>
+<li>The pieces will be loose and wobbly.</li>
+<li>The magnets will keep popping out.</li>
+<li>The screws will be loose and slip in the holders.</li>
+<li>You will be generally frustrated with the results.</li>
+</ul>
 </ol>
 
 If you choose the third path above, you can skip these introductory notes and go directly to the Getting Started page.
