@@ -48,6 +48,13 @@ If you don't already have an image editing program, or if you don't know how to 
 
 The instructions in this section assume you are using Inkscape; if you make changes using another editing program, you'll have to adjust your actions as needed.
 
+##Setting the laser power
+
+lasers are uncalibrated
+Laser tubes get weak with age
+Laser optics get smoky
+
+
 ##Magnet holes
 
 The optics rings use cylindrical magnets 6mm x 6mm. 
@@ -55,4 +62,5 @@ The optics rings use cylindrical magnets 6mm x 6mm.
 ## Screw holes
 
 The holders use 
+
 
