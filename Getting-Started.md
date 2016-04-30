@@ -41,7 +41,7 @@ Once the pieces are cut, peel off the paper backing for a perfect piece.
 
 ##Screws
 
-The holders and rings can use either 4mm or 10-32 cap-head screws<sup>*</sup>, 12mm or 1/2 inch long. These are available by the box at the local hardware store, or on eBay. A packet of 50 should be plenty.
+The holders and rings can use either 4mm or 10-32 cap-head screws<sup>1</sup>, 12mm or 1/2 inch long. These are available by the box at the local hardware store, or on eBay. A packet of 50 should be plenty.
 
 The screws should be \[black\] regular steel, which is magnetic, and *not* \[shiny\] stainless steel, which is only slightly magnetic. See the image on right.
 
@@ -49,7 +49,7 @@ The screws should be \[black\] regular steel, which is magnetic, and *not* \[shi
 Search eBay for "M4 Black Steel Allen Socket Head Screw -button". About $5 for a packet of 50. Any length 12mm or over can be used.
 
 
-(*) The tap hole for these two is so close that it doesn't matter which one you use. 
+(1) The tap hole for these two is so close that it doesn't matter which one you use. 
 
 ##Threading the screw holes
 
