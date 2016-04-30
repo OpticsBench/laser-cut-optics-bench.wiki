@@ -1,7 +1,7 @@
 ##Overview
 
 There are three ways to build this project. Choose one of the following:
-* Adjust and tune your local copy to match your laser
+* Adjust and tune local file copies to match your laser
   * The pieces will snap firmly together
   * No glue is needed
   * The kit is easy to adjust and change
