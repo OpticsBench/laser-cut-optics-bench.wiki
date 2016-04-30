@@ -11,24 +11,21 @@ Sources are DXF files that you can import and cut with most laser software.
 Although inexpensive, the system can make variety of interesting and subtle optical setups:
 
 #####Simple experiments
-
 *Show lens type and focal point
 
 #####Intermediate experiments
-
-*Project an image on a screen
-*A simple telescope
-*A simple microscope
+* Project an image on a screen
+* A simple telescope
+* A simple microscope
 
 #####Advanced experiments
-
-*[Michaelson Interferometer](https://en.wikipedia.org/wiki/Michelson_interferometer)
-*Measure the speed of light
-*Measuring the [specific rotation](https://en.wikipedia.org/wiki/Specific_rotation) of organic substances
+* [Michaelson Interferometer](https://en.wikipedia.org/wiki/Michelson_interferometer)
+* Measure the speed of light
+* Measuring the [specific rotation](https://en.wikipedia.org/wiki/Specific_rotation) of organic substances
 
 ####Research ideas
-*Design and development of different lens systems
-*The [Michaelson Interferometer](https://en.wikipedia.org/wiki/Michelson_interferometer) as a measurement tool
+* Design and development of different lens systems
+* The [Michaelson Interferometer](https://en.wikipedia.org/wiki/Michelson_interferometer) as a measurement tool
 
 [[Before You Begin]]
 
