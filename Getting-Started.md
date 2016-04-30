@@ -18,11 +18,37 @@ So for example, on our software (LaserCut, by Rabbit Software) the steps would b
 
 ```
 File->New
-File->Import
-(select file)
+File->Import (select file)
 Set power: 100%
 Set speed: 6mm/sec
 Air blow: On
 Calculate
 Download
 ```
+
+*Note:* The speed and power shown above are appropriate for our aging 80-watt cutter. The settings for your specific machine will be different.
+
+##Acrylic
+
+The designs should be cut from 1/4" cast acrylic, with paper backing.
+ * The actual thickness (without paper) is 0.022"
+ * Cast acrylic cuts much better than extruded acrylic
+ * The paper backing generally makes much nicer pieces
+
+Once the pieces are cut, peel off the paper backing for a perfect piece.
+
+##Screws
+
+The holders and rings can use either 4mm or 10-32 cap-head screws<sup>*</sup>, 12mm or 1/2 inch long. These are available by the box at the local hardware store, or on eBay. A packet of 50 should be all you need.
+
+The screws should be \[black\] regular steel, which is magnetic, and *not* \[shiny\] stainless steel, which is only slightly magnetic. See the image on right.
+
+
+(Search for "M4 Black Steel Allen Socket Head Screw -button" on ebay. About $5 for a packet of 50. Any length 12mm or over can be used.)
+
+
+(*) The tap hole for these two is so close that it doesn't matter which one you use. 
+
+##Magnets
+
+The rings use 6mm x 6mm rare earth barrel magnets, which 
