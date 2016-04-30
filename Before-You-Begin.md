@@ -1,31 +1,29 @@
 ##Overview
 
 There are three ways to build this project. Choose one of the following:
-<ol type="a" start="a">
-<li>Adjust and tune local file copies to match your laser</li>
+<ol type="a">
+<li>Adjust and tune local file copies to match your laser
 <ul>
 <li>The pieces will snap firmly together.</li>
 <li>No glue is needed.</li>
 <li>The kit is easy to adjust and change.</li>
 <li>The hardware can be removed and reused.</li>
 <li>The system is a joy to use.</li>
-</ul>
-<ol type="a" start="b">
-<li>Use hot glue and/or epoxy glue</li>
+</ul></li>
+<li>Use hot glue and/or epoxy glue
 <ul>
 <li>The pieces will be permanently fixed.</li>
 <li>It's messy, and takes an extra step.</li>
 <li>The hardware is fixed and can't be changed.</li>
 <li>But the system *does* work.</li>
-</ul>
-<ol type="a" start="c">
-<li>Immediately start laser-cutting</li>
+</ul></li>
+<li>Immediately start laser-cutting
 <ul>
 <li>The pieces will be loose and wobbly.</li>
 <li>The magnets will keep popping out.</li>
 <li>The screws will be loose and slip in the holders.</li>
 <li>You will be generally frustrated with the results.</li>
-</ul>
+</ul></li>
 </ol>
 
 If you choose the third path above, you can skip these introductory notes and go directly to the Getting Started page.
