@@ -1,7 +1,7 @@
 ##Overview
 
 There are three ways to build this project. Choose one of the following:
-<ol type="a">
+<ol type="a" start="a">
 <li>Adjust and tune local file copies to match your laser</li>
 <ul>
 <li>The pieces will snap firmly together.</li>
@@ -10,7 +10,7 @@ There are three ways to build this project. Choose one of the following:
 <li>The hardware can be removed and reused.</li>
 <li>The system is a joy to use.</li>
 </ul>
-<ol type="a">
+<ol type="a" start="b">
 <li>Use hot glue and/or epoxy glue</li>
 <ul>
 <li>The pieces will be permanently fixed.</li>
@@ -18,7 +18,7 @@ There are three ways to build this project. Choose one of the following:
 <li>The hardware is fixed and can't be changed.</li>
 <li>But the system *does* work.</li>
 </ul>
-<ol type="a">
+<ol type="a" start="c">
 <li>Immediately start laser-cutting</li>
 <ul>
 <li>The pieces will be loose and wobbly.</li>
