@@ -49,7 +49,7 @@ The screws should be \[black\] regular steel, which is magnetic, and *not* \[shi
 Search eBay for "M4 Black Steel Allen Socket Head Screw -button". About $5 for a packet of 50. Any length 12mm or over can be used.
 
 
-<sup>(1)</sup> The tap hole for these two is so close that it doesn't matter which one you use. 
+<sup>(1)</sup> The tap hole sizes for these are almost equal, so it doesn't matter which one you use. 
 
 ##Threading the screw holes
 
