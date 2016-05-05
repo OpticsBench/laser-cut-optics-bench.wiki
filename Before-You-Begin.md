@@ -48,18 +48,20 @@ The easiest way to find the right feature size is to make a test cut. If the hol
 
 ##How to modify the files
 
-The laser files DXF format, which is pretty universal for laser systems. Many image editing programs can read, modify, and save these types of files.
+The laser files are in DXF format, which is pretty universal for laser systems. Many image editing programs can read, modify, and save these types of files.
 
 If you already use an image editing program that can import DXF files, we recommend using that program.
 
-If you don't already have an image editing program, or if you don't know how to edit a DXF file in your program, we recommend using [Inkscape](https://inkscape.org/en/). It's free, and works on Windows, Linux, and Mac OSX.
+If you don't already have an image editing program, or if you don't know how to edit a DXF file in your program, we recommend using [Inkscape](https://inkscape.org/en/). It's free, and works on Windows, Linux, and Mac OS X.
 
 The instructions in this section assume you are using Inkscape; if you make changes using another editing program, you'll have to adjust your actions as needed.
 
 ##Setting the laser power
 
-lasers are uncalibrated
+Lasers are uncalibrated
+
 Laser tubes get weak with age
+
 Laser optics get smoky
 
 
