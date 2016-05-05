@@ -19,13 +19,13 @@ Although inexpensive, the system can make variety of interesting and subtle opti
 * A simple microscope
 
 #####Advanced experiments
-* [Michaelson Interferometer](https://en.wikipedia.org/wiki/Michelson_interferometer)
+* [Michelson Interferometer](https://en.wikipedia.org/wiki/Michelson_interferometer)
 * Measure the speed of light
 * Measuring the [specific rotation](https://en.wikipedia.org/wiki/Specific_rotation) of organic substances
 
 #####Research ideas
 * Design and development of lens systems
-* The [Michaelson Interferometer](https://en.wikipedia.org/wiki/Michelson_interferometer) as a measurement tool
+* The [Michelson Interferometer](https://en.wikipedia.org/wiki/Michelson_interferometer) as a measurement tool
 
 [[Before You Begin]]
 
