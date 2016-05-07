@@ -41,7 +41,7 @@ Once the pieces are cut, peel off the paper backing for a perfect piece.
 
 ##Screws
 
-The holders and rings can use either 4mm or 10-32 cap-head screws<sup>(1)</sup>, 12mm or 1/2 inch long. These are available by the box at the local hardware store, or on eBay. A packet of 50 should be plenty.
+The holders and rings can use either 5mm x 0.8 or 10-32 cap-head screws<sup>(1)</sup>, 12mm or 1/2 inch long. These are available by the box at the local hardware store, or on eBay. A packet of 50 should be plenty.
 
 The screws should be \[black\] regular steel, which is magnetic, and *not* \[shiny\] stainless steel, which is only slightly magnetic. See the image on right.
 
@@ -53,7 +53,7 @@ Search eBay for "M4 Black Steel Allen Socket Head Screw -button". About $5 for a
 
 ##Threading the screw holes
 
-You will need a 4mm or 10-32 screw tap, these are available at the local hardware store or on eBay.
+You will need a 5mm or 10-32 screw tap, these are available at the local hardware store or on eBay.
 
 The holes can be quickly tapped using a screw gun: drill "forward" while holding the acrylic loosely, then drill "backward" to back the tap out again. Takes about 10 seconds per hole.
 
