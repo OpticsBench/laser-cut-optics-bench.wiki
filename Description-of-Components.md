@@ -16,7 +16,7 @@ Lasercut component holders are used to attach the various mounts. The mounts con
 
 The component holders are snapped to the baseplate with neodymium magnets.
 
-![Lens Holder in clear acrylic]( https://raw.githubusercontent.com/OpticsBench/laser-cut-optics-bench/master/images/Component-Holder.png )
+![Lens Holder in clear acrylic]( https://github.com/OpticsBench/OpticsBenchImages/blob/master/images/Component-Holder.png )
 
 ## Filter mount
 
@@ -27,14 +27,14 @@ Spring mount filter holder accommodates circular or rectangular filters or [[tes
 The standard mirror mount consists of a standard ring mount with a mirror glued to the ring.
 The piezo mirror mount consists of XXX to allow for fine adjustments of the mirror position, such as in interferometry experiments.
 
-![Lens Holder in clear acrylic]( https://raw.githubusercontent.com/OpticsBench/laser-cut-optics-bench/master/images/Lens-Holder.png )
+![Lens Holder in clear acrylic]( https://github.com/OpticsBench/OpticsBenchImages/blob/master/images/Lens-Holder.png )
 
 ## Mirror mount
 
 The standard mirror mount consists of a standard ring mount with a mirror glued to the ring.
 The piezo mirror mount consists of XXX to allow for fine adjustments of the mirror position, such as in interferometry experiments.
 
-![Prototype Mirror mount]( https://raw.githubusercontent.com/OpticsBench/laser-cut-optics-bench/master/images/Mirror-mount.png )
+![Prototype Mirror mount]( https://github.com/OpticsBench/OpticsBenchImages/blob/master/images/Mirror-mount.png )
 
 ## Prism mount
 
@@ -58,7 +58,7 @@ One common iris diaphragm is the pinhole which creates an infinite depth of fiel
 
 A reticle is a clear device with cross-hairs used for aligning the optical path.
 
-![Reticle Examples](https://raw.githubusercontent.com/OpticsBench/laser-cut-optics-bench/master/images/384px-Reticles_vector.png)
+![Reticle Examples](https://github.com/OpticsBench/OpticsBenchImages/blob/master/images/384px-Reticles_vector.png)
 
 Image By Jellocube27 at English Wikipedia - Transferred from en.wikipedia to Commons by Nandhp., Public Domain, https://commons.wikimedia.org/w/index.php?curid=6951396
 
@@ -72,7 +72,7 @@ The eyepiece mount holds a microscope eyepiece (23mm outer diameter).
 
 The laser mount consists of a lasercut ring with a XX diameter hole cut in the center which will admit a small laser. The laser battery pack can be velcroed to the component holder base.
 
-![Prototype Laser mount]( https://raw.githubusercontent.com/OpticsBench/laser-cut-optics-bench/master/images/Laser-Holder.png )
+![Prototype Laser mount]( https://github.com/OpticsBench/OpticsBenchImages/blob/master/images/Laser-Holder.png )
 
 ## Diode mount
 
