@@ -16,9 +16,11 @@ Thin lens equation: (1/focal length) = (1/object distance) + (1/image distance)
 
 At the same time you can measure the linear magnification of the lens (which is related to the focal length).
 
-Linear magnification = (object height) / (image height)
-Linear magnification = (object distance) / (image distance)
-Linear magnification = (focal length) / (object distance) - (focal length)
+Linear magnification = (image height) / (object height)
+
+Linear magnification = (image distance) / (object distance)
+
+Linear magnification = (focal length) / (focal length) - (object distance)
 
 For further information on lens optics, focal length and magnification, see [Wikipedia on Lens Optics](https://en.wikipedia.org/wiki/Lens_%28optics%29)
 
@@ -35,6 +37,8 @@ For further information on lens optics, focal length and magnification, see [Wik
 * Rails
 
 # Procedure
+
+(image of object / lens / target / LED set up for experiment)
 
 1. Place the object and lens in their respective holders
 1. Align the holders and target in a straight line using the rails
