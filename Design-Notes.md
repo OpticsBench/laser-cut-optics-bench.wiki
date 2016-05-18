@@ -28,7 +28,7 @@ We might make "full kit" designs later on.
 
 In order to prevent reader overload, wiki pages should have a "quickstart" section at the top, composed of an unordered list of single-line task descriptions. Example:
 
-####Making a Holder Quick Start:
+######Making a Holder Quick Start:
 * Download the file
 * Cut out a holder
 * Tap the holes
