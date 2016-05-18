@@ -47,3 +47,5 @@ Although inexpensive, the system can make variety of interesting and subtle opti
 [[Experiment Resources]]
 
 [[Recommended Starting Optics Kit]]
+
+[[Design Notes]]
