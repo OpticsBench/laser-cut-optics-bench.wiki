@@ -4,11 +4,11 @@ This page describes some of the design decisions and why they were made.
 
 Probably not of interest to the end user, but useful if you want to design a new holder or ring.
 
-## Measurements
+### Measurements
 
 All measurements should be in mm. Despite this excellent suggestion, most acrylic is sold in English units in the U.S., so there's some exceptions.
 
-## Laser files
+### Laser files
 
 All laser files will be .DXF format, which seems to be the universal input format for dropcut machining.
 
@@ -24,22 +24,35 @@ This allows the user to cut pieces out of scrap and unused bits of acrylic from 
 
 We might make "full kit" designs later on.
 
-## Wiki pages
+### Wiki pages
 
 In order to prevent reader overload, wiki pages should have a "quickstart" section at the top, composed of an unordered list of single-line task descriptions. Example:
 
+####Making a Holder Quick Start:
+* Download the file
+* Cut out a holder
+* Tap the holes
+* Snap together
+* Insert screws
+* (optional) Insert magnets to the base
 
 
-## Acrylic
+### Acrylic
 
 The project uses 1/4" cast acrylic with paper backing.
 
-We discussed using other thicknesses and even tested 1/8" acrylic holders.
+"Cast" acrylic laser cuts better than extruded, paper backing works better than plastic backing.
+
+We discussed using other thicknesses and even tested 1/8" acrylic holders:
+*The 1/4" plexi is much sturdier for the base holders
+*The thicker plastic holds screw threads better
+*The price is almost the same on eBay: $17 (1/8") versus $21 (1/4") for a 24"x24" sheet.
+*Having both sizes would add complexity to the project.
+
+It's important to keep project complexity at a minimum, so we decided to use only 1/4" thick acrylic.
 
 
-
-
-## Magnets
+### Magnets
 
 The project uses 6mm by 6mm cylindrical magnets. These were chosen to be longer than the acrylic is thick, so that magnets can be flush on one side and stick out a little on the other.
 
