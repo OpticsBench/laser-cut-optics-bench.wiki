@@ -53,6 +53,7 @@ We discussed using other thicknesses and even tested 1/8" acrylic holders:
 
 It's important to keep project complexity at a minimum, so we decided to design pieces from 1/4" acrylic.
 
+Several pieces of 1/4" acrylic were measured, and found to be 0.226" thick.
 
 ### Magnets
 
