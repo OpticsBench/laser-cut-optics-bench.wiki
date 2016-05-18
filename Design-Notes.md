@@ -14,7 +14,7 @@ All laser files will be .DXF format, which seems to be the universal input forma
 
 All laser files import in the mm scale.
 
-Each .DXF files should contain a single-component: one holder (4 pieces), one clamp holder (6 pieces), one ring (1 piece), and so on (instead of having a full "kit" of 6 holders and 10 rings filling a blank sheet.
+Each .DXF files should contain a single-component: one holder (4 pieces), one clamp holder (6 pieces), one ring (1 piece), and so on. We will not have a "full kit" file of 6 holders and 10 rings filling a blank sheet.
 
 This makes it easier for us to tune and modify the files in the near term.
 
@@ -41,7 +41,9 @@ In order to prevent reader overload, wiki pages should have a "quickstart" secti
 
 The project uses 1/4" cast acrylic with paper backing.
 
-"Cast" acrylic laser cuts better than extruded, paper backing works better than plastic backing.
+"Cast" acrylic laser cuts better than extruded.
+
+Paper backing works better than plastic backing.
 
 We discussed using other thicknesses and even tested 1/8" acrylic holders:
 *The 1/4" plexi is much sturdier for the base holders
@@ -49,7 +51,7 @@ We discussed using other thicknesses and even tested 1/8" acrylic holders:
 *The price is almost the same on eBay: $17 (1/8") versus $21 (1/4") for a 24"x24" sheet.
 *Having both sizes would add complexity to the project.
 
-It's important to keep project complexity at a minimum, so we decided to use only 1/4" thick acrylic.
+It's important to keep project complexity at a minimum, so we decided to design pieces from 1/4" acrylic.
 
 
 ### Magnets
