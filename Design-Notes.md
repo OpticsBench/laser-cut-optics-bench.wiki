@@ -1,0 +1,50 @@
+# Design notes
+
+This page describes some of the design decisions and why they were made.
+
+Probably not of interest to the end user, but useful if you want to design a new holder or ring.
+
+## Measurements
+
+All measurements should be in mm. Despite this excellent suggestion, most acrylic is sold in English units in the U.S., so there's some exceptions.
+
+## Laser files
+
+All laser files will be .DXF format, which seems to be the universal input format for dropcut machining.
+
+All laser files import in the mm scale.
+
+Each .DXF files should contain a single-component: one holder (4 pieces), one clamp holder (6 pieces), one ring (1 piece), and so on (instead of having a full "kit" of 6 holders and 10 rings filling a blank sheet.
+
+This makes it easier for us to tune and modify the files in the near term.
+
+This allows the user to cut pieces out of scrap and unused bits of acrylic from other projects.
+
+(And in particular, users may be able to get scrap pieces for free from the local sign shop.)
+
+We might make "full kit" designs later on.
+
+## Wiki pages
+
+In order to prevent reader overload, wiki pages should have a "quickstart" section at the top, composed of an unordered list of single-line task descriptions. Example:
+
+
+
+## Acrylic
+
+The project uses 1/4" cast acrylic with paper backing.
+
+We discussed using other thicknesses and even tested 1/8" acrylic holders.
+
+
+
+
+## Magnets
+
+The project uses 6mm by 6mm cylindrical magnets. These were chosen to be longer than the acrylic is thick, so that magnets can be flush on one side and stick out a little on the other.
+
+Sometimes it's useful to have the magnets stick out, and we don't envision a case where the magnets have to be flush on both sides.
+
+We tested 4mm cylindrical magnets, and found that they were recessed on both sides of the acrylic (which might cause problems), and were a bit weaker than the 6mm size.
+
+Several 6mm magnets were measured using a micrometer, and were found to be within 0.001" of their nominal values in both dimensions.
