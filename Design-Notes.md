@@ -8,7 +8,7 @@ Probably not of interest to the end user, but useful if you want to design a new
     Magnet hole           : 5.95mm, appropriate for a 6mm magnet
     Holder screw hole     : 4.10mm, appropriate for M5/8 or 10-32 fine pitch.
     Holder screw clearance: 5.10mm, appropriate for M5 and 10-32
-    Acrylic slot          : 5.70mm, appropriate for 1/4" acrylic 0.226" actual thickness (=5.74mm)
+    Acrylic slot          : 5.70mm, appropriate for 1/4" acrylic 0.226" actual (=5.74mm)
 
 (Screw holes are not as critical, since the tap will ream them to size.)
 
