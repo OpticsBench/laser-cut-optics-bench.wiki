@@ -86,4 +86,5 @@ Length isn't critical. The screws should be at least 12mm long, 20mm is recommen
 ISO guidelines for M5-0.80 (coarse pitch) screw are clearance hole of 5.10mm         and tap hole of 4.20mm.
 UNF guidelines for 10-32   (  fine pitch) screw are clearance hole of 4.90mm (3/16") and tap hole of 4.10mm.
 
+These sizes are less critical, since the tap will ream the hole to the proper size.
 
