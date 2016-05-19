@@ -9,6 +9,7 @@ Probably not of interest to the end user, but useful if you want to design a new
     Holder screw hole     : 4.10mm, for M5/8 or 10-32 fine pitch.
     Holder screw clearance: 5.10mm, for M5 and 10-32
     Acrylic slot          : 5.70mm, for 1/4" acrylic actually 0.226" (=5.74mm) thick
+    Laser diode           : 5.98mm, 6mm laser diode,slight friction fit
 
 (Screw holes are not as critical, since the tap will ream them to size.)
 
