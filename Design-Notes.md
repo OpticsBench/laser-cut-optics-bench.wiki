@@ -64,3 +64,26 @@ Sometimes it's useful to have the magnets stick out, and we don't envision a cas
 We tested 4mm cylindrical magnets, and found that they were recessed on both sides of the acrylic (which might cause problems), and were a bit weaker than the 6mm size.
 
 Several 6mm magnets were measured using a micrometer, and were found to be within 0.001" of their nominal values in both dimensions.
+
+### Magnet holes
+
+Several holes of various sizes were cut with the laser and measured using a set of precision-ground dowel rods.
+
+A hole 0.05mm smaller than nominal gives a strong friction fit for the magnets, so the DXF files will use this as the nominal value for magnet holes.
+
+(As an aside, the laser at the MakeitLabs hackerspace cuts holes 0.05 larger than spec, so when we cut discs we adjust the holes to be 5.90mm to compensate.)
+
+### Screws
+
+The project uses 5mm x 0.8 or 10-32 (fine pitch) cap-head screws, since the tap holes for each are almost identical.
+
+The screws must be [black, magnetic] regular steel, and not [silver, slightly magnetic] stainless steel.
+
+Length isn't critical. The screws should be at least 12mm long, 20mm is recommended.
+
+### Screw Holes
+
+ISO guidelines for M5-0.80 (coarse pitch) screw are clearance hole of 5.10mm         and tap hole of 4.20mm.
+UNF guidelines for 10-32   (  fine pitch) screw are clearance hole of 4.90mm (3/16") and tap hole of 4.10mm.
+
+
