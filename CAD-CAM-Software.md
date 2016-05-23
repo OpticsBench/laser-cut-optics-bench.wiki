@@ -39,7 +39,7 @@ I found it easy to find tutorials on YouTube for LibreCAD. QCAD would prefer you
 In order to resize the polylines that represent the hole in either program, you need to provide a center reference. I did so by creating a new layer (_centers_), and adding a horizontal and vertical line on the boundaries of the hole. The intersection of these lines then serves as the center of the hole for scaling.
 
 * Open DXF
-* Add Layer "centers"
+* Add Layer _centers_
 * Select Constrain to Entity
 * Select Line > Horizontal Line (length 10) at left boundary of hole on _centers_ layer
 * Select Line > Vertical Line (length 10) at bottom boundary of hole on _centers_ layer
@@ -69,7 +69,7 @@ To do so:
 * Create a new Sketch
 * Select Insert > Insert DXF and browse for the DXF of interest
 * Select the hole to modify
-* Apply a Fix constraint to the 4 polylines that make up the hole (this is the frustrating bit, as the centers are all coincident, if you get an odd result to the next step, go back and hit Fix a few more times)
+* Apply a Fix constraint to the center point of the 4 polyline arcs that make up the hole (this is the frustrating bit, as the centers are all coincident, if you get an odd result to the next step, go back and hit Fix a few more times)
 * Dimension across the diameter of the hole
 * Enter the new size
 * Save the Sketch as a DXF (right click on the Sketch name and Save as DXF).
