@@ -8,6 +8,8 @@ When scaling the holes, be careful to use the center of the hole as a scale refe
 
 If you are already an expert in [CAD](https://en.wikipedia.org/wiki/Computer-aided_design) software, you probably already have a favorite. If I haven't listed it below, I apologize. We have had luck with the following software packages.
 
+Reviewing this list, if all you want to do is resize the holes and are not CAD savvy, I would recommend Inkscape as the simplest and most intuitive option.
+
 ## [CAM](https://en.wikipedia.org/wiki/Computer-aided_manufacturing) software provided with your laser cutter
 
 The CAM software provided with our laser cutter has a simple CAD front end. This may be all that you need and should be your starting point.
