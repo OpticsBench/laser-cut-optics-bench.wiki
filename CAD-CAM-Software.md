@@ -16,7 +16,7 @@ The CAM software provided with our laser cutter has a simple CAD front end. This
 
 ## Inkscape
 
-[Inkscape](https://inkscape.org/en/) is an open-source, free vector graphics program that can import and export DXF files within limits. To scale a hole (or holes):
+[Inkscape](https://inkscape.org/en/) is an open-source, free vector graphics program that can import and export DXF files within limits. Inkscape is _not_ CAD software. To scale a hole (or holes):
 
 * Open the DXF in Inkscape
 * Open the Transform dialog and select the Scale tab.
