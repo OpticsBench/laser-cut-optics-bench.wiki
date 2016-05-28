@@ -27,27 +27,3 @@ Although inexpensive, the system can make variety of interesting and subtle opti
 #####Research ideas
 * Design and development of lens systems
 * The [Michelson Interferometer](https://en.wikipedia.org/wiki/Michelson_interferometer) as a measurement tool
-
-[[Before You Begin]]
-
-[[Getting Started]]
-
-[[Simple experiments]]
-
-[[Intermediate experiments]]
-
-[[Advanced experiments]]
-
-
-
-[[Detailed Description]]
-
-[[Description of Components]]
-
-[[Experiment Resources]]
-
-[[Recommended Starting Optics Kit]]
-
-[[Design Notes]]
-
-[[CAD/CAM Software]]
