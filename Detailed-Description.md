@@ -28,4 +28,4 @@ The intent is that a highschool or other group that has access to a laser cutter
 
 Set out holders, grab a handful of component rings, and quickly run an experiment.
 
-![Bounced Laser setup]( https://raw.githubusercontent.com/OpticsBench/laser-cut-optics-bench/master/images/Bounced-Laser.JPG )
+![Bounced Laser setup](https://github.com/OpticsBench/OpticsBenchImages/blob/master/images/Bounced-Laser.JPG)
