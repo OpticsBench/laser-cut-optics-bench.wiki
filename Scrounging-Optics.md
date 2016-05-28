@@ -22,6 +22,8 @@ The only thing I actually paid for was the telescope ($10), and that was only be
 
 Enough glass lenses and mirrors for 3 kits, with lenses left over!
 
+[Scrounged Lenses](https://github.com/OpticsBench/OpticsBenchImages/blob/master/images/Scrounging.JPG)
+
 I live in cow-town New Hampshire, so I expect most students will be able to scavenge glass lenses with little or no effort.
 
 I'm planning on disassembling everything and documenting the process (and noting what you would hope to find), so people will know ahead of time what to look for.
