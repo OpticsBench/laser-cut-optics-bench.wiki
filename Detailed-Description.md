@@ -1,10 +1,4 @@
-## DETAILS
-
-Back to [[Home]]
-
-Next [[Description of Components]]
-
-Previous [[Detailed Description]]
+#Detailed Description
 
 To do optics experiments you need a way to hold the components (lenses, lasers, gratings, and whatnot) at a particular height and particular orientation. For example, a laser holder will need a way to adjust the "aim" of the laser up/down and left/right so that the beam lines up with the optical axis of the other components.
 
@@ -14,12 +8,7 @@ This project describes a set of aim-able optical holders that can be constructed
 
 It's meant as a low-cost teaching tool for high-schools and home experimenters.
 
-Although inexpensive, the system can make variety of interesting and subtle optical setups, such as:
-
-* [Laser Interferometry](https://en.wikipedia.org/wiki/Interferometry)
-* Design and development of different lens systems
-* Measure the speed of light
-* Measurements of lens type and focal point
+Although inexpensive, the system can make variety of interesting and subtle optical setups.
 
 The system uses a rings with embedded magnets that can stick to holders with cap-head screws. The screws can then be adjusted to "aim" the optical device up/down and right/left as needed.
 

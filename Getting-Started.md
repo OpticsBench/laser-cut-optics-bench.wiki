@@ -8,7 +8,7 @@ git clone https://github.com/OpticsBench/laser-cut-optics-bench.git
 
 Git is free, and runs on Windows, Linux, and Mac OSX. You can get it [here](https://git-scm.com/downloads).
 
-If you don't have git you can use the [web interface](https://github.com/OpticsBench/laser-cut-optics-bench) to view and download individual files. Find the button in the upper right that says _Download ZIP_
+If you don't have git you can use the [web interface](https://github.com/OpticsBench/laser-cut-optics-bench) to view and download individual files. Find the button in the upper right that says _Clone_or_Download_
 
 ##Using the files
 
@@ -77,12 +77,5 @@ Search eBay for "6 mm magnet cylinder". About $12 for a packet of 50. Consider g
 
 ##What should I make?
 
-A good starting kit:
-
-* 6 regular holders
-* 2 clamp holders
-* 1 Laser disc
-* 2 mirrors
-* 1 Target ring
-* 2 Adjustable lens holders
+See [[Recommended Starting Optics Kit]]
 
