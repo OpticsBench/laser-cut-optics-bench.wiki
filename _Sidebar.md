@@ -16,9 +16,9 @@
 
 ###Simple experiments
 
-[[Measure focal length of lens]]
+[[Basic Optics]]
 
-[[Show lens type and focal point]]
+[[Measure focal length of lens]]
 
 ###Intermediate experiments
 
