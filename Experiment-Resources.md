@@ -1,11 +1,5 @@
 # Experiment Resources
 
-Back to [[Home]]
-
-Next [[Recommended Starting Optics Kit]]
-
-Previous [[Description of Components]]
-
 Simply googling "optics experiments" brings up a host of websites with experiments suitable for grade school, high school, college level, and the hobbyist.
 
 A sampling:
