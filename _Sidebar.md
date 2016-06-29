@@ -18,7 +18,7 @@
 
 [[Basic Optics]]
 
-[[Measure focal length of lens]]
+[[Demonstration Telescopes]]
 
 ###Intermediate experiments
 
