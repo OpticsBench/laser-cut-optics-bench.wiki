@@ -13,7 +13,9 @@ Here is a video on YouTube demonstrating the lens profile set in action: [Lens P
 There are three files for the Basic Profile Optics:
 
 [DXF file for convex lenses in a variety of focal lengths](https://github.com/OpticsBench/laser-cut-optics-bench/tree/master/laser/biconvex_lens.dxf)
+
 [DXF file for concave lenses in a variety of focal lengths](https://github.com/OpticsBench/laser-cut-optics-bench/tree/master/laser/biconcave_lens.dxf)
+
 [DXF file for alignment bars](https://github.com/OpticsBench/laser-cut-optics-bench/tree/master/laser/side_bars.dxf)
 
 I would recommend cutting two each of the lens files to give yourself room for experimentation.
