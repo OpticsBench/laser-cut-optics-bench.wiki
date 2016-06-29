@@ -1,6 +1,4 @@
-# Demonstration Telescopes
-
-The optics in a telescope perform two functions:
+The optics in a [refracting telescope](https://en.wikipedia.org/wiki/Refracting_telescope) perform two functions:
 
 * Light Amplification (making dim objects brighter)
 * Magnification (making distant objects appear larger)
