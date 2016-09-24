@@ -8,7 +8,7 @@ Commercial holders are usually complex and expensive.
 
 If you have access to a laser cutter, you can make a pretty decent optics kit for around $50 which lets you make a wide variety of optical experiments, from basic principles all the way through college-level experiments. 
 
-<hr width="100%"></div>
+<hr width="100%">
 
 ##Rings and Holders
 
@@ -20,7 +20,7 @@ The kit uses holders with steel screws that mate to rings with embedded magnets.
 
 The rings can be "aimed" up/down left/right by adjusting the screws, so if the ring has a laser or mirror, it's easy to align it to the optical axis.
 
-<hr width="100%"></div>
+<hr width="100%">
 
 <img align="right" src="images/YourOwnRingsSmall.jpg" width="50%">
 
@@ -32,7 +32,7 @@ For example, the clamp holder will hold flat optics such as filters, polarizers,
 
 You can adjust the height as needed to put the plate in the optical axis.
 
-<hr width="100%"></div>
+<hr width="100%">
 
 ##Getting Lenses
 
@@ -46,7 +46,7 @@ My friends and family know that I'm collecting lenses, so everyone keeps giving 
 
 I'm now drowning in lenses.
 
-<hr width="100%"></div>
+<hr width="100%">
 
 ##Lens storage
 
@@ -62,7 +62,7 @@ The result is a "lens portfolio", a sort of shelf system for storage. Each shelf
 
 You can store a surprising number of lenses this way. Also, when the shelves are laid out it's very easy to browse and select the right lens. Much easier than rooting around in a box of lenses!
 
-<hr width="100%"></div>
+<hr width="100%">
 
 ##Kit storage
 
@@ -75,7 +75,7 @@ For about $15 you can get a Husky branded parts organizer and make a lens portfo
  
 <img align="right" src="images/LittleFolioCaseSmall.jpg" width="50%">
 
-<hr width="100%"></div>
+<hr width="100%">
 
 <img align="right" src="images/CaseOpenSmall.jpg" width="50%">
 
@@ -88,7 +88,7 @@ And the entire kit can be carried around or packed for storage.
 
 The holders won't get mixed or bounce around within the case, and the optics are protected in foam wells.
 
-<hr width="100%"></div>
+<hr width="100%">
 
 ##Optics for students
 
@@ -98,7 +98,7 @@ For younger students, the project has lasercut pieces for teaching the basics.
 
 The lens profile set shown here can be used to demonstrate most of the basic principles of optics: positive and negative lenses, ray tracing, and even simple lens systems like the one shown below. 
 
-<hr width="100%"></div>
+<hr width="100%">
 
 <img align="right" src="images/BasicsDemoSmall.jpg" width="50%">
 
@@ -109,6 +109,6 @@ The full set contains 16 profiles, and includes a selection of positive and nega
 
 The pieces all fit in a single case folio shelf.
 
-<hr width="100%"></div>
+<hr width="100%">
 
 [[Getting Started]]
