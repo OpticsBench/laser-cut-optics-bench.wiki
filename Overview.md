@@ -73,7 +73,9 @@ For about $15 you can get a Husky branded parts organizer and make a lens portfo
 (Husky 16-1/2 in. 8-Bin Deep Pro Organizer, Black, Model # 211102. Available at Home Depot.)
 
  
-<img align="right" src="images/CaseClosedPackedSmall.jpg" width="50%">
+<img align="right" src="images/LittleFolioCaseSmall.jpg" width="50%">
+
+<hr width="100%"></div>
 
 Ring holders and clamp holders nest together alongside the folio.
 
