@@ -94,17 +94,21 @@ The holders won't get mixed or bounce around within the case, and the optics are
 
 <img align="right" src="images/Lens-ProfileSet1.jpg" width="50%">
 
-<img align="right" src="images/BasicsDemoSmall.jpg" width="50%">
-
-<img align="right" src="images/LensProfileSetSmall.jpg" width="50%">
-
 For younger students, the project has lasercut pieces for teaching the basics.
 
 The lens profile set shown here can be used to demonstrate most of the basic principles of optics: positive and negative lenses, ray tracing, and even simple lens systems like the one shown below. 
+
+<hr width="100%"></div>
+
+<img align="right" src="images/BasicsDemoSmall.jpg" width="50%">
+
+<img align="right" src="images/LensProfileSetSmall.jpg" width="50%">
 
 Of course you can't do precision optics with these, but one of our team members demonstrated ray tracing through a 3-lens Newtonian telescope.	 
 The full set contains 16 profiles, and includes a selection of positive and negative lenses, prisms in several orientations, and alignment guides.
 
 The pieces all fit in a single case folio shelf.
+
+<hr width="100%"></div>
 
 [[Getting Started]]
