@@ -30,6 +30,8 @@ For example, the clamp holder will hold flat optics such as filters, polarizers,
 
 You can adjust the height as needed to put the plate in the optical axis.
 
+<hr width="100%"></div>
+
 ##Getting Lenses
 
 <img align="right" src="images/ScavengedSmall.jpg" width="50%">
@@ -41,6 +43,8 @@ Glass lenses are pretty-much everywhere, and are easy to come by. You can often 
 My friends and family know that I'm collecting lenses, so everyone keeps giving me their old camcorders, slide projectors, telescopes, and binoculars. I saw the barrels apart on the bandsaw and use the lenses in my kit.
 
 I'm now drowning in lenses.
+
+<hr width="100%"></div>
 
 ##Lens storage
 
@@ -55,6 +59,8 @@ I added hardboard sheets top and bottom in the manner of book covers. A rubber b
 The result is a "lens portfolio", a sort of shelf system for storage. Each shelf has posterboard (thin cardboard) backing for support, a thin foam floor, a thick sheet with lasercut holes, and a thin canopy sheet.
 
 You can store a surprising number of lenses this way. Also, when the shelves are laid out it's very easy to browse and select the right lens. Much easier than rooting around in a box of lenses!
+
+<hr width="100%"></div>
 
 ##Kit storage
 
@@ -77,6 +83,8 @@ And the entire kit can be carried around or packed for storage.
 The holders won't get mixed or bounce around within the case, and the optics are protected in foam wells.
 
 <img align="right" src="images/SuitcasePackedSmall.jpg" width="50%">
+
+<hr width="100%"></div>
 
 ##Optics for students
 
