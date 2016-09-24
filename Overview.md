@@ -8,7 +8,7 @@ Commercial holders are usually complex and expensive.
 
 If you have access to a laser cutter, you can make a pretty decent optics kit for around $50 which lets you make a wide variety of optical experiments, from basic principles all the way through college-level experiments. 
 
-<br style="clear: both">
+<p style="clear: both" />
 
 ##Rings and Holders
 
