@@ -22,9 +22,9 @@ The rings can be "aimed" up/down left/right by adjusting the screws, so if the r
 
 <hr width="100%"></div>
 
-<img align="right" src="images/ClampHolderSmall.jpg" width="50%">
-
 <img align="right" src="images/YourOwnRingsSmall.jpg" width="50%">
+
+<img align="right" src="images/ClampHolderSmall.jpg" width="50%">
 
 You can design your own rings to mount the optics you have, and the project has designs that handle common components: lasers, lenses, mirrors, and so on.
 
