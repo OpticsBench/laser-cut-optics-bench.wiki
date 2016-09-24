@@ -92,7 +92,7 @@ The holders won't get mixed or bounce around within the case, and the optics are
 
 ##Optics for students
 
-<img align="right" src="images/LensProfileSet1.jpg" width="50%">
+<img align="right" src="images/Lens-ProfileSet1.jpg" width="50%">
 
 <img align="right" src="images/BasicsDemoSmall.jpg" width="50%">
 
