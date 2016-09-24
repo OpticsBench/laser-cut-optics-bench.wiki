@@ -2,9 +2,9 @@
 
 To do optics experiments you need a way to hold the components (lenses, lasers, gratings, and whatnot) at a particular height and particular orientation. For example, a laser holder will need a way to adjust the "aim" of the laser up/down and left/right so that the beam lines up with the optical axis of the other components.
 
-Commercial holders are usually complex and expensive.
-
 <img align="right" src="images/BenchOverview.jpg" width="50%">
+
+Commercial holders are usually complex and expensive.
 
 If you have access to a laser cutter, you can make a pretty decent optics kit for around $50 which lets you make a wide variety of optical experiments, from basic principles all the way through college-level experiments. 
 
@@ -19,6 +19,8 @@ If you have access to a laser cutter, you can make a pretty decent optics kit fo
 The kit uses holders with steel screws that mate to rings with embedded magnets. When you need a specific component, just grab a ring and a holder and *snap* - you've have a ready made optical holder.
 
 The rings can be "aimed" up/down left/right by adjusting the screws, so if the ring has a laser or mirror, it's easy to align it to the optical axis.
+
+<hr width="100%"></div>
 
 <img align="right" src="images/ClampHolderSmall.jpg" width="50%">
 
