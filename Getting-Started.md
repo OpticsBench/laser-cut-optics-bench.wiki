@@ -8,7 +8,7 @@ git clone https://github.com/OpticsBench/laser-cut-optics-bench.git
 
 Git is free, and runs on Windows, Linux, and Mac OSX. You can get it [here](https://git-scm.com/downloads).
 
-If you don't have git you can use the [web interface](https://github.com/OpticsBench/laser-cut-optics-bench) to view and download individual files. Find the button in the upper right that says _Clone_or_Download_
+If you don't have git you can use the [web interface](https://github.com/OpticsBench/laser-cut-optics-bench) to view and download individual files. Find the button in the upper right that says "Clone or Download"
 
 ##Using the files
 
@@ -33,7 +33,7 @@ Download
 ##Acrylic
 
 The designs should be cut from 1/4" cast acrylic, with paper backing.
- * The actual thickness (without paper) is 0.22"
+ * The actual thickness (without paper) may vary
  * Cast acrylic cuts much better than extruded acrylic
  * The paper backing generally makes much nicer pieces
 
@@ -41,7 +41,7 @@ Once the pieces are cut, peel off the paper backing for a perfect piece.
 
 ##Screws
 
-The holders and rings can use either 5mm x 0.8 or 10-32 cap-head screws<sup>(1)</sup>, 12mm or 1/2 inch long. These are available by the box at the local hardware store, or on eBay. A packet of 50 should be plenty.
+The holders and rings can use either 5mm x 0.8 or 10-32 cap-head screws<sup>(1)</sup>, 12mm or 1/2 inch long. These are available by the box at the local hardware store, or on eBay. One packet of 50 should be plenty.
 
 The screws should be \[black\] regular steel, which is magnetic, and *not* \[shiny\] stainless steel, which is only slightly magnetic. See the image on right.
 
@@ -77,5 +77,6 @@ Search eBay for "6 mm magnet cylinder". About $12 for a packet of 50. Consider g
 
 ##What should I make?
 
-See [[Recommended Starting Optics Kit]]
+[[Recommended Starting Optics Kit]]
 
+Read [[Before You Cut]] before doing anything!

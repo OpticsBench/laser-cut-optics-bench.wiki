@@ -4,49 +4,18 @@
 
 [[Home]]
 
-[[Before You Begin]]
+[[Ovferview]]
 
 [[Getting Started]]
 
-[[CAD and CAM Software]]
+[[Before You Cut]]
 
-[[Scrounging Optics]]
+[[Recommended Starting Optics Kit]]
 
-##Experiments
+[[Design Notes]]
 
-###Simple experiments
+###Example experiments
 
 [[Basic Optics]]
 
 [[Demonstration Telescopes]]
-
-###Intermediate experiments
-
-[[Project an image on a screen]]
-
-[[A simple telescope]]
-
-[[A simple microscope]]
-
-###Advanced experiments
-
-[[Michelson Interferometer]]
-
-[[Measure the speed of light]]
-
-[[Measuring the specific rotation of organic substances]]
-
-##The Hierloom Optics Kit
-
-[[Detailed Description]]
-
-[[Description of Components]]
-
-[[Experiment Resources]]
-
-[[Recommended Starting Optics Kit]]
-
-##Notes
-
-[[Design Notes]]
-
