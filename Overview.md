@@ -4,7 +4,7 @@ To do optics experiments you need a way to hold the components (lenses, lasers, 
 
 Commercial holders are usually complex and expensive.
 
-<div>
+<div style="display: block;">
 <img align="right" src="images/BenchOverview.jpg" width="50%">
 
 If you have access to a laser cutter, you can make a pretty decent optics kit for around $50 which lets you make a wide variety of optical experiments, from basic principles all the way through college-level experiments. 
