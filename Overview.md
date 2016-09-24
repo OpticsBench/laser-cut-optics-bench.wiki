@@ -77,16 +77,16 @@ For about $15 you can get a Husky branded parts organizer and make a lens portfo
 
 <hr width="100%"></div>
 
+<img align="right" src="images/CaseOpenSmall.jpg" width="50%">
+
+<img align="right" src="images/SuitcasePackedSmall.jpg" width="50%">
+
 Ring holders and clamp holders nest together alongside the folio.
 
 Extra storage bays in the front (near the handle) can hold non-flat items and extra hardware as needed.	
 And the entire kit can be carried around or packed for storage.
 
-<img align="right" src="images/CaseOpenSmall.jpg" width="50%">
-
 The holders won't get mixed or bounce around within the case, and the optics are protected in foam wells.
-
-<img align="right" src="images/SuitcasePackedSmall.jpg" width="50%">
 
 <hr width="100%"></div>
 
