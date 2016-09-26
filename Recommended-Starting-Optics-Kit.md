@@ -5,11 +5,47 @@ for rings and holders - it's only limited by your imagination!
 
 The following set of holders and mounts make a good start toward a hobbyist or educational optical bench:
 
-* 6 regular holders
+* 6 ring holders
+* 2 Adjustable lens holders
 * 2 clamp holders
-* 1 Laser disc
+* 1 Laser ring
 * 2 mirrors
 * 1 Target ring
-* 2 Adjustable lens holders
 
+##Ring holders
 
+<img align="right" src="images/RingHolder1Small.jpg" width="50%">
+
+Six ring holders let you set up a complete laser interferometer.
+
+Don't forget to make some rings! You can permanently mount your most frequently used optics on rings for
+quick and easy access.
+
+<hr width="100%">
+
+##Adjustable Lens Holders
+
+<img align="right" src="images/RingHolder1Small.jpg" width="50%">
+
+<img align="right" src="images/RingHolder2Small.jpg" width="50%">
+
+The adjustable lend holder will grab and hold a small lens (or any small, round component) in the optical axis.
+
+<hr width="100%">
+
+##Clamp holders
+
+<img align="right" src="images/LaserSpotSize.jpg" width="50%">
+
+Two clamp holders let you place anything flat in the optical axis.
+
+Microscope slides, 35mm slides, film negatives, polarized filters, color filters, and so on can be easily
+grabbed and held using the clamp holders.
+
+<hr width="100%">
+
+##Laser ring
+
+##Mirrors
+
+##Target ring
