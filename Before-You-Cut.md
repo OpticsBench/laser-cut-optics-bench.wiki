@@ -85,7 +85,7 @@ If the slot test piece would fall out, then this notch is too wide and you shoul
 
 <hr width="100%">
 
-<img align="right" src="images/TabTest1Small.jpg" width="50%">
+<img align="right" src="images/TabTest2Small.jpg" width="50%">
 
 Continue down the left-hand side trying to press-fit the slot test into notch after notch until you find a slot where the test piece can be pressed firmly into the notch and won't fall out again.
 
