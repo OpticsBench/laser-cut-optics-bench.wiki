@@ -118,7 +118,7 @@ Try building a ring holder to start. Edit the file "HolderRing.dxf" using the in
 
 Continue adjusting and building until you get a good fit, then make note of the measurements you used.
 
-This only needs doing once, but when you get it right it will save you a lot of future grief and aggravation.
+This only needs to be done once, but when you get it right it will save you a lot of future grief and aggravation.
 
 ##Changing magnet holes
 
