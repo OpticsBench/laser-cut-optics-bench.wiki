@@ -25,9 +25,9 @@ quick and easy access.
 
 ##Adjustable Lens Holders
 
-<img align="right" src="images/RingHolder1Small.jpg" width="50%">
+<img align="right" src="images/AdjRing1Small.jpg" width="50%">
 
-<img align="right" src="images/RingHolder2Small.jpg" width="50%">
+<img align="right" src="images/AdjRing2Small.jpg" width="50%">
 
 The adjustable lend holder will grab and hold a small lens (or any small, round component) in the optical axis.
 
@@ -35,7 +35,7 @@ The adjustable lend holder will grab and hold a small lens (or any small, round 
 
 ##Clamp holders
 
-<img align="right" src="images/LaserSpotSize.jpg" width="50%">
+<img align="right" src="images/ClampHolderSmall.jpg" width="50%">
 
 Two clamp holders let you place anything flat in the optical axis.
 
