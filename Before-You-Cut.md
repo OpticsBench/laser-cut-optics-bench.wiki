@@ -8,7 +8,11 @@ Then you will need to modify your local copies of the downloaded files, based on
 
 You only need to do this once at the beginning, and then every piece should snap together without glue.
 
+<hr width="100%">
+
 ##Why modify the files
+
+<img align="right" src="images/LaserSpotSize.jpg" width="50%">
 
 All lasers have kerf, which is the amount of material removed to make a cut. It is analogous to the width of a slit made by a saw, due to the width of the blade.
 
@@ -18,7 +22,11 @@ For small features such as magnet holes, the kerf is a substantial fraction of t
 
 For best results, you should modify your local copy of the cut files to suit your laser setup. When you have correctly sized magnet holes and tab widths, all the pieces should snap together without glue.
 
+<hr width="100%">
+
 ##Step 1: Cut out the test cut panel
+
+<img align="right" src="images/CutTestPlateSmall.jpg" width="50%">
 
 Cut out the file "CutTest.dxf" on your laser, using the same acrylic you will be using for optics holders.
 
@@ -32,13 +40,27 @@ Speed: 10mm/sec
 Air blow: On
 ```
 
+<hr width="100%">
+
 ##Step 2: Find the optimal magnet hole size
+
+<img align="right" src="images/MagnetOnPliersSmall.jpg" width="50%">
+
+<img align="right" src="images/PressInMagnetSmall.jpg" width="50%">
 
 Place a 6mm magnet on one jaw of a pair of pliers, and try to press-fit it into the upper hole on the right-hand side of the cut test board (labelled 6.10mm). If you can draw the magnet out with the pliers, then this hole is too big.
 
+<hr width="100%">
+
+<img align="right" src="images/PressCompleteSmall.jpg" width="50%">
+
 Continue down the right-hand side trying to press-fit the magnet into hole after hole, until you find a hole where the magnet is firmly held by the acrylic and can't be drawn out using the pliers.
 
-(You should be able to push the magnet out using a rod or small screwdriver.)
+<hr width="100%">
+
+<img align="right" src="images/RemoveMagnetSmall.jpg" width="50%">
+
+You should be able to push the magnet out using a rod or small screwdriver.
 
 Make note of the corresponding hole diameter.
 
@@ -48,21 +70,32 @@ Example: For our 80 watt laser, we use
 Magnet Hole: 5.88mm
 ```
 
-Note: We determined that 5.90 is a little too lose, so we made the hole a tiny bit smaller. Make a ring or two and see what works for you.
+We determined that 5.90 is a little too lose, so we made the hole a tiny bit smaller. Make a ring or two and see what works for you.
+
+<hr width="100%">
 
 ##Step 3: Find the optimal tab width
+
+<img align="right" src="images/TabTest1Small.jpg" width="50%">
+
 
 Take the piece labelled "slot test" (the smaller piece cout from the middle of the cut test board) and press it into the upper-most notch on the left-hand side of the board (labelled 5.85mm). The "legs" of the slot test piece should just reach the vertical line.
 
 If the slot test piece would fall out, then this notch is too wide and you should try a narrower one.
 
+<hr width="100%">
+
+<img align="right" src="images/TabTest1Small.jpg" width="50%">
+
 Continue down the left-hand side trying to press-fit the slot test into notch after notch until you find a slot where the test piece can be pressed firmly into the notch and won't fall out again.
 
 Make note of the corresponding notch width.
 
-Note 1: If the legs of the test piece don't reach the vertical line, then the notch is too narrow.
+<hr width="100%">
 
-Note 2: If one notch is loose but the next one is too tight, you can use a number that is in-between.
+*Note 1:* If the legs of the test piece don't reach the vertical line, then the notch is too narrow.
+
+*Note 2:* If one notch is loose but the next one is too tight, you can use a number that is in-between.
 
 Example: For our 80 watt laser, we use
 
@@ -70,7 +103,7 @@ Example: For our 80 watt laser, we use
 Notch width: 5.47mm
 ```
 
-Note: We determined that 5.45 is a little too tight because the pieces were too difficult to assemble and would sometimes break.
+We determined that 5.45 is a little too tight because the pieces were too difficult to assemble and would sometimes break.
 
 
 ##How to edit the files
@@ -81,24 +114,29 @@ If you already use an image editing program that can import DXF files, we recomm
 
 If you don't already use an editing program, we have instructions for some of the popular packages here: [[CAD and CAM Software]]. Pick the one that seems easiest for you.
 
-We recommend editing and building a single ring holder to start. Edit the file "HolderRing.dxf" using the instructions below, then cut and assemble one holder. If the pieces are too loose or tight, go back and adjust the magnet holes and tab widths as needed.
+Try building a ring holder to start. Edit the file "HolderRing.dxf" using the instructions below, then cut and assemble one holder. If the pieces are too loose or tight, go back and adjust the magnet holes and tab widths as needed.
 
 Continue adjusting and building until you get a good fit, then make note of the measurements you used.
 
-This only need to be done once, but when you get it right it will save you a lot of future grief and aggravation.
+This only needs doing once, but when you get it right it will save you a lot of future grief and aggravation.
 
 ##Changing magnet holes
 
+<img align="right" src="images/ChangeMagnetHoles.jpg" width="50%">
+
 Open a file, select each magnet hole in turn, and change the diameter to be the value determined in step #2 above.
 
-So for any of the rings, there should be 3 holes of 5.95mm around the circumference of the ring. Change these holes to be the correct magnet hole diameter for your laser, and save the file.
+Rings should have 3 holes of 5.95mm around the circumference of the ring. Change these holes to be the correct magnet hole diameter for your laser, and save the file.
 
 Do this for all ring files.
 
-So for any of the holders, there should be 2 holes of 5.95mm on the base plate. These magnets help the base plate stick to a metal surface. Change these holes to be the correct magnet hole diameter for your laser, and save the file.
+Holders should have 2 holes of 5.95mm on the base plate. These magnets help the base plate stick to a metal surface. Change these holes to be the correct magnet hole diameter for your laser, and save the file.
 
+<hr width="100%">
 
 ##Changing tab widths
+
+<img align="right" src="images/ChangeTabWidths.jpg" width="50%">
 
 The tab slots are separate rectangles overlaid on the piece outline. You can change the rectangle width without affecting anything else on the piece.
 
@@ -111,3 +149,5 @@ Do this for all the holder files.
 So for the ring holder and the clamp holder, there should be 1 rectangle of width 5.5mm in the middle of the base plate, and two rectangles of 5.5mm height in the side braces (the two triangular pieces). Change these rectangles to be the correct width (base plate) and height (side braces) for your laser, and save the file.
 
 Go through all the files and adjust tab rectangles as needed.
+
+<hr width="100%">
