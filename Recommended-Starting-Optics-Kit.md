@@ -27,7 +27,7 @@ quick and easy access.
 
 <img align="right" src="images/AdjRing1Small.jpg" width="50%">
 
-<img align="right" src="images/AdjRing2Small.jpg" width="50%">
+<img align="right" src="images/AdjRing2Small.png" width="50%">
 
 The adjustable lend holder will grab and hold a small lens (or any small, round component) in the optical axis.
 
