@@ -77,6 +77,7 @@ Search eBay for "6 mm magnet cylinder". About $12 for a packet of 50. Consider g
 
 ##What should I make?
 
+Read [[Before You Cut]] before doing anything!
+
 [[Recommended Starting Optics Kit]]
 
-Read [[Before You Cut]] before doing anything!

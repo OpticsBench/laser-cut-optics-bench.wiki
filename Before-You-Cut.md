@@ -151,3 +151,8 @@ So for the ring holder and the clamp holder, there should be 1 rectangle of widt
 Go through all the files and adjust tab rectangles as needed.
 
 <hr width="100%">
+
+##What should I make?
+
+[[Recommended Starting Optics Kit]]
+
