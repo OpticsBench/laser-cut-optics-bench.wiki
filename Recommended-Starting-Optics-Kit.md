@@ -50,6 +50,16 @@ grabbed and held using the clamp holders.
 
 ##Laser ring
 
+<img align="right" src="images/BouncedLaser.jpg" width="50%">
+
+One of the most fun optics components is the laser ring!
+
+The screws on the holders can be adjusted to focus the laser and mirrors up/down and left/right as needed to put the laser spot exactly where you want it.
+
+It takes no time at all to perfectly align the laser.
+
+<hr width="100%">
+
 ##Mirrors
 
 <img align="right" src="images/Mirrors.jpg" width="50%">
@@ -63,8 +73,6 @@ What is the fun of having a laser without some mirrors?
 <img align="right" src="images/TargetDisk.jpg" width="50%">
 
 The target ring (disk, actually) is for showing projected images and laser spots.
-
-<hr width="100%">
 
 You can also laser-print a graticle or other pattern, cut it out with a pair of scissors, and attach it to the target using magnets or glue.
 
