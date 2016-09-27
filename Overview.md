@@ -112,3 +112,10 @@ The pieces all fit in a single case folio shelf.
 <hr width="100%">
 
 [[Getting Started]]
+
+[[Before You Cut]]
+
+[[Recommended Starting Optics Kit]]
+
+[[Rings]]
+

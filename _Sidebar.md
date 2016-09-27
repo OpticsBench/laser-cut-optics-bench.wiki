@@ -9,3 +9,6 @@
 [[Before You Cut]]
 
 [[Recommended Starting Optics Kit]]
+
+[[Rings]]
+
