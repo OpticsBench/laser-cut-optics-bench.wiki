@@ -12,6 +12,8 @@ If you don't have git you can use the [web interface](https://github.com/OpticsB
 
 ##Using the files
 
+**Note:** Read [[Before You Cut]] before cutting anything!
+
 The design files are are in DXF format, which is the universal format for laser cutters.
 
 You will need to import the designs into your laser cutter software, set the power appropriate to your system, then cut the pieces.
@@ -41,6 +43,8 @@ Once the pieces are cut, peel off the paper backing for a perfect piece.
 
 ##Screws
 
+<img align="right" src="images/Screws.jpg" width="50%">
+
 The holders and rings can use either 5mm x 0.8 or 10-32 cap-head screws<sup>(1)</sup>, 12mm or 1/2 inch long. These are available by the box at the local hardware store, or on eBay. One packet of 50 should be plenty.
 
 The screws should be \[black\] regular steel, which is magnetic, and *not* \[shiny\] stainless steel, which is only slightly magnetic. See the image on right.
@@ -49,9 +53,13 @@ The screws should be \[black\] regular steel, which is magnetic, and *not* \[shi
 Search eBay for "M4 Black Steel Allen Socket Head Screw -button". About $5 for a packet of 50. Any length 12mm or over can be used.
 
 
+<hr width="100%">
+
 <sup>(1)</sup> The tap hole sizes for these are almost equal, so it doesn't matter which one you use. 
 
 ##Threading the screw holes
+
+<img align="right" src="images/DrillThreads.jpg" width="50%">
 
 You will need a 5mm or 10-32 screw tap, these are available at the local hardware store or on eBay.
 
@@ -60,6 +68,8 @@ The holes can be quickly tapped using a screw gun: drill "forward" while holding
 You can also thread the holes by hand using a tap holder. It's tedious and time consuming, but it does work.
 
 Search eBay for "M4 tap", about $1 each.
+
+<hr width="100%">
 
 ##Magnets
 

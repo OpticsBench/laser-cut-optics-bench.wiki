@@ -5,12 +5,16 @@ for rings and holders - it's only limited by your imagination!
 
 The following set of holders and mounts make a good start toward a hobbyist or educational optical bench:
 
+<img align="right" src="images/StartingKit.jpg" width="50%">
+
 * 6 ring holders
 * 2 Adjustable lens holders
 * 2 clamp holders
 * 1 Laser ring
 * 2 mirrors
 * 1 Target ring
+
+<hr width="100%">
 
 ##Ring holders
 
