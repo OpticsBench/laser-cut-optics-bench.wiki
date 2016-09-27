@@ -24,7 +24,7 @@ The kit defines only a handful of rings, on purpose. Don't be afraid to modify t
 
 ##Target ring
 
-<img align="right" src="images/SpecialRings.jpg" width="50%">
+<img align="right" src="images/TargetDisk.jpg" width="50%">
 
 The target ring (disk, actually) is for showing projected images and laser spots.
 

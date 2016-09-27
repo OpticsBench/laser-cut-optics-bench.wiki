@@ -52,4 +52,20 @@ grabbed and held using the clamp holders.
 
 ##Mirrors
 
+<img align="right" src="images/Mirrors.jpg" width="50%">
+
+What is the fun of having a laser without some mirrors?
+
+<hr width="100%">
+
 ##Target ring
+
+<img align="right" src="images/TargetDisk.jpg" width="50%">
+
+The target ring (disk, actually) is for showing projected images and laser spots.
+
+<hr width="100%">
+
+You can also laser-print a graticle or other pattern, cut it out with a pair of scissors, and attach it to the target using magnets or glue.
+
+<hr width="100%">
