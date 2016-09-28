@@ -6,7 +6,7 @@
 
 <hr width="100%">
 
-<img align="right" src="images/BasicsDemoSmall.jpg" width="50%">
+<img align="right" src="images/LensProfileSetSmall.jpg" width="50%">
 
 <hr width="100%">
 
