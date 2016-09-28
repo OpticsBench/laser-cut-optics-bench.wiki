@@ -119,7 +119,9 @@ The pieces all fit in a single case folio shelf.
 
 [[Rings]]
 
-[[Holders]]
+[[Ring Holder]]
+
+[[Clamp Holder]]
 
 [[Lens Profiles]]
 

@@ -52,10 +52,9 @@ The screws should be \[black\] regular steel, which is magnetic, and *not* \[shi
 
 Search eBay for "M4 Black Steel Allen Socket Head Screw -button". About $5 for a packet of 50. Any length 12mm or over can be used.
 
+<sup>(1)</sup> The tap hole sizes for these are almost equal, so it doesn't matter which one you use. 
 
 <hr width="100%">
-
-<sup>(1)</sup> The tap hole sizes for these are almost equal, so it doesn't matter which one you use. 
 
 ##Threading the screw holes
 
@@ -70,6 +69,18 @@ You can also thread the holes by hand using a tap holder. It's tedious and time 
 Search eBay for "M4 tap", about $1 each.
 
 <hr width="100%">
+
+###A note about screws
+
+We recommend the screws noted above, but in reality any size screw will do, so long as they're regular steel and not stainless steel.
+
+If you already have screws you want to use, you don't even need to change the [screw hole sizes in the files - just use the appropriate tap, and the tap will ream out the smaller hole to the correct size.
+
+(I personally use 10-24 x 1/2" screws from Harbor Freight. Works fine.)
+
+Fine pitch screws will give better aim control of the rings, and cap-head screws are easier for fingers to grab than pan-head types.
+
+The screws should be snug in their holes, with no perceptible wobble.
 
 ##Magnets
 

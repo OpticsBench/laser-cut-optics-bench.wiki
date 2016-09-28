@@ -10,9 +10,9 @@
 
 [[Recommended Starting Optics Kit]]
 
-[[Rings]]
-
 [[Ring Holder]]
+
+[[Rings]]
 
 [[Clamp Holder]]
 
