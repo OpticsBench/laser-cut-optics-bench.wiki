@@ -82,6 +82,8 @@ Fine pitch screws will give better aim control of the rings, and cap-head screws
 
 The screws should be snug in their holes, with no perceptible wobble.
 
+<hr width="100%">
+
 ##Magnets
 
 The rings use 6mm x 6mm rare earth barrel magnets, which are pressed in using pliers (see image on right).

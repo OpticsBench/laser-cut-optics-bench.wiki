@@ -117,11 +117,9 @@ The pieces all fit in a single case folio shelf.
 
 [[Recommended Starting Optics Kit]]
 
+[[Holders]]
+
 [[Rings]]
-
-[[Ring Holder]]
-
-[[Clamp Holder]]
 
 [[Lens Profiles]]
 

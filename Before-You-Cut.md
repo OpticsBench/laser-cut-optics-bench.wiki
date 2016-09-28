@@ -93,9 +93,9 @@ Make note of the corresponding notch width.
 
 <hr width="100%">
 
-*Note 1:* If the legs of the test piece don't reach the vertical line, then the notch is too narrow.
+**Note 1:** If the legs of the test piece don't reach the vertical line, then the notch is too narrow.
 
-*Note 2:* If one notch is loose but the next one is too tight, you can use a number that is in-between.
+**Note 2:** If one notch is loose but the next one is too tight, you can use a number that is in-between.
 
 Example: For our 80 watt laser, we use
 

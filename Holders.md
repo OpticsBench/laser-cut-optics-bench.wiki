@@ -1,3 +1,33 @@
+**Note:** Read [[Before You Cut]] before making any!
+
+#Clamp Holder
+
+##Construction
+
+<img align="right" src="images/RingHolder1Small.jpg" width="50%">
+
+The ring holder has 3 slot rectangles and two magnet holes that should be modified to suit your laser, as described in [[Before You Cut]].
+
+Simply peel off the paper, press the riser firmly into the base, and press the side braces into the holder.
+
+<hr width="100%">
+
+<img align="right" src="images/DrillThreads.jpg" width="50%">
+
+With the tap chucked in a drill gun, drill quickly in/out to thread the holes. The threading process only takes a few seconds for each hole.
+
+<hr width="100%">
+
+##Optional base magnets
+
+Sometimes it's useful to have the holder stick to a surface more agressively.
+
+The base has holes for magnets which can be inserted to help it stick to a magnetic surface, such as a magnetic whiteboard or the side of a computer case.
+
+Inserting the base magnets is optional, most of the time they are not needed.
+
+Place a 6mm magnet on one jaw of a pair of pliers, and press-fit it into a magnet hole on the base. Repeat the operation for the other magnet.
+
 #Clamp holder
 
 <img align="right" src="images/ClampHolderSmall.jpg" width="50%">
@@ -11,6 +41,8 @@ The clamp holder can be a bit fiddly, so take some care when you clamp something
 Also, the clamp holder can be used in 2 configurations, which makes it more ocmplicated than other holders.
 
 <hr width="100%">
+
+#Clamp Holder
 
 ##Construction
 

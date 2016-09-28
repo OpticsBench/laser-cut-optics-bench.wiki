@@ -10,7 +10,7 @@
 
 [[Recommended Starting Optics Kit]]
 
-[[Ring Holder]]
+[[Holders]]
 
 [[Rings]]
 

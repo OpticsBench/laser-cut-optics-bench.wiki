@@ -20,9 +20,7 @@ If the magnet sticks to the pliers and can be drawn out, then this hole is too b
 
 <hr width="100%">
 
-###Note
-
-If all the magnets point in the same direction (all North-up or all North-down), they'll nest better in the case and you'll be able to stack multiple rings together on one ring holder.
+**Note: ** If all the magnets point in the same direction (all North-up or all North-down), they'll nest better in the case and you'll be able to stack multiple rings together on one ring holder.
 
 ##Make your own rings!
 
@@ -78,9 +76,7 @@ Shine the laser directly on the target and adjust the beam so it hits dead cente
 
 <hr width="100%">
 
-###Note
-
-Cheap laser diodes from eBay are generally worthless, don't waste your time or money. Instead, get a $1 laser pointer from the local Dollar store.
+**Note:** Cheap laser diodes from eBay are generally worthless, don't waste your time or money. Instead, get a $1 laser pointer from the local Dollar store.
 
 The store-bought lasers are brighter, more reliable, and will save you time and money in the long run.
 
@@ -116,6 +112,6 @@ Make the hole in the ring just slightly smaller (0.05 mm) than the lens, taking 
 
 The lens should firmly press into the hole and won't fall out.
 
-If the lens does fall out, cut a new ring with a smaller hole or dab some epoxy glue on the inside of the ring.
+If the lens does fall out, cut a new ring with a smaller hole or dab some epoxy glue tn the inside of the ring.
 
 <hr width="100%">

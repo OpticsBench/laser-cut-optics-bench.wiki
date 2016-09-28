@@ -1,13 +1,14 @@
+**Note:** Read [[Before You Cut]] before making any!
+
 #Lens Profiles
 
-##Make your own rings!
-
-<img align="right" src="images/MagnetInstallRing.jpg" width="50%">
-
-Place a 6mm magnet on one jaw of a pair of pliers, and press-fit it into a magnet hole on the outer edge of the ring.
+<img align="right" src="images/BasicsDemoSmall.jpg" width="50%">
 
 <hr width="100%">
 
-##Make your own rings!
+<img align="right" src="images/BasicsDemoSmall.jpg" width="50%">
 
-JDJ JDJ JDJ Alignment Bars@@@
+<hr width="100%">
+
+##Alignment rods
+
