@@ -4,11 +4,13 @@
 
 <img align="right" src="images/MagnetOnPliersRing.jpg" width="50%">
 
-<img align="right" src="images/MagnetInRing.jpg" width="50%">
-
 <img align="right" src="images/MagnetInstallRing.jpg" width="50%">
 
 Place a 6mm magnet on one jaw of a pair of pliers, and press-fit it into a magnet hole on the outer edge of the ring.
+
+<hr width="100%">
+
+<img align="right" src="images/MagnetInRing.jpg" width="50%">
 
 If the magnet sticks to the pliers and can be drawn out, then this hole is too big and you should adjust the magnet holes in your local copy.
 
@@ -28,8 +30,6 @@ The kit defines only a handful of rings, on purpose. Don't be afraid to modify t
 
 The target ring (disk, actually) is for showing projected images and laser spots.
 
-<hr width="100%">
-
 You can also laser-print a graticle or other pattern, cut it out with a pair of scissors, and attach it to the target using magnets or glue.
 
 <hr width="100%">
@@ -38,9 +38,11 @@ You can also laser-print a graticle or other pattern, cut it out with a pair of 
 
 <img align="right" src="images/AdjRing1Small.jpg" width="50%">
 
-<img align="right" src="images/AdjRing2Small.png" width="50%">
-
 The adjustable lend holder will grab and hold a small lens (or any small, round component) in the optical axis.
+
+<hr width="100%">
+
+<img align="right" src="images/AdjRing2Small.png" width="50%">
 
 The screws can be 4-40 by 3/8" or the metric equivalent, and should be loose enough for the three wedges to slide in and out to accomodate various lens sizes.
 
@@ -56,11 +58,11 @@ You can mount mirrors on rings, or just glue some flat magnets to the backs of m
 
 To properly align magnets for gluing:
 
-1) Position a ring holder so that the screws point up vertically
-2) Attach magnets to the screws
-3) Put a dab of epoxy onto the magnets
-4) Place the mirror onto the gluey magnets
-5) Let the glue set
+1. Position a ring holder so that the screws point up vertically
+2. Attach magnets to the screws
+3. Put a dab of epoxy onto the magnets
+4. Place the mirror onto the gluey magnets
+5. Let the glue set
 
 After the glue has set, the magnets should align with the holder screws.
 
@@ -74,12 +76,12 @@ After the glue has set, the magnets should align with the holder screws.
 
 Frequently used lenses can be mounted in their own rings.
 
-This condensing lens is used for the interferometer setup, so for convenience
-I decided to put it in its own ring.
+This condensing lens is used for the interferometer demo, so for convenience
+I put it in its own ring.
 
 Make the hole in the ring just slightly smaller than the lens (0.05 mm smaller), taking into account the laser kerf from the test cut panel.
 
-The lens should then firmly press into the hole and won't fall out.
+The lens should firmly press into the hole and won't fall out.
 
 If the lens does fall out, cut a new ring with a smaller hole or put three small dabs of epoxy glue on the inside of the ring.
 
