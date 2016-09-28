@@ -14,11 +14,9 @@
 
 [[Rings]]
 
-[[Lens Folios]]
+[[Storage]]
 
-[[Carrying Case]]
-
-[[Lens Profile]]
+[[Lens Profiles]]
 
 [[Where To Get Optics]]
 
