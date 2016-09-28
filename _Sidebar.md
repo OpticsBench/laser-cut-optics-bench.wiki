@@ -14,8 +14,6 @@
 
 [[Rings]]
 
-[[Clamp Holder]]
-
 [[Lens Folios]]
 
 [[Carrying Case]]
