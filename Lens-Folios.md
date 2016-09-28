@@ -1,7 +1,5 @@
 ##Assembling rings
 
-**Note:** Read [[Before You Cut]] before making any!
-
 <img align="right" src="images/MagnetOnPliersRing.jpg" width="50%">
 
 <img align="right" src="images/MagnetInstallRing.jpg" width="50%">

@@ -50,6 +50,30 @@ A small (7") rubber band around the outside acts as a spring, with gentle pressu
 
 <hr width="100%">
 
+##Laser ring
+
+<img align="right" src="images/LaserRingSmall.jpg" width="50%">
+
+One of the most interesting rings you can make is a laser ring. Press-fit the laser into a hole in the middle of the ring, and use a separate battery pack for power.
+
+It's useful to have the switch separate from the laser head, so that you don't jostle the laser when switching it on and off.
+
+You can get a nice 3-battery case for about $1 on eBay, search for "Battery Holder AAA with switch".
+
+<hr width="100%">
+
+<img align="right" src="images/BouncedLaser.png" width="50%">
+
+It's easy to align the laser using the screws on the holder.
+
+Shine the laser directly on the target and adjust the beam so it hits dead center, then bounce the laser off of the mirror onto the target and adjust the mirror until the beam hits dead center.
+
+<hr width="100%">
+
+**Note:** Cheap laser diodes from eBay are generally worthless, don't waste your time or money. Instead, get a $1 laser pointer from the local Dollar store.
+
+The store-bought lasers are brighter, more reliable, and will save you time and money in the long run.
+
 ##Mirror rings
 
 <img align="right" src="images/Mirrors.jpg" width="50%">

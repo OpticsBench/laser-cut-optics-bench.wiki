@@ -20,7 +20,7 @@
 
 [[Carrying Case]]
 
-[[Lens Profiles]]
+[[Lens Profile]]
 
 [[Where To Get Optics]]
 
