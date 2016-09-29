@@ -12,7 +12,7 @@ Check craigslist, yard sales, flea markets, and the local dump, look for the old
 
 In two weeks without any effort, just keeping an eye out for optics in my daily routine, I managed to collect:
 
-<img align="right" src="images/ScavengedOpticsSmall.jpg" width="50%">
+<img align="right" src="images/ScavengedSmall.jpg" width="50%">
 
 * A microfiche reader (lenses, target)
 * A scanner (prisms, front surface mirrors)
