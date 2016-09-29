@@ -1,4 +1,6 @@
-**Note:** Please help! If you know of a simpler way to edit DXF files to scale the features, please write up a quick recipe and send it to me.
+CAD Software for modifying the design files
+
+**Note:** Please help! If you know of a simpler way to edit DXF files to scale the features, please send me a recipe.
 
 LibreCad is **wildly** complicated for such a simple operation!
 
