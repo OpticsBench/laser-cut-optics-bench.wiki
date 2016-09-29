@@ -1,4 +1,4 @@
-CAD Software for modifying the design files
+# CAD Software for modifying the design files
 
 **Note:** Please help! If you know of a simpler way to edit DXF files to scale the features, please send me a recipe.
 
@@ -20,6 +20,8 @@ The software provided with your laser cutter may have the ability to modify and 
 
 For example, the software that comes with our laser (LaserCut, by Rabbit Laser) works very well for selecting and resizing holes and rectangles.
 
+<hr width="100%">
+
 ## Lasercut
 
 Lasercut (by Rabbit Software) is supplied with lasers sold by Rabbit laser, and is *very* easy to use.
@@ -33,6 +35,8 @@ Lasercut (by Rabbit Software) is supplied with lasers sold by Rabbit laser, and 
 * Repeat for each feature to be changed
 * Select File->Export
 * Save the file
+
+<hr width="100%">
 
 ## LibreCAD
 
