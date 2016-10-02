@@ -1,5 +1,3 @@
-##Overview
-
 To do optics experiments you need a way to hold the components (lenses, lasers, gratings, and whatnot) at a particular height and particular orientation. For example, a laser holder will need a way to adjust the "aim" of the laser up/down and left/right so that the beam lines up with the optical axis of the other components.
 
 <img align="right" src="images/BenchOverview.jpg" width="50%">
@@ -78,6 +76,8 @@ For about $15 you can get a Husky branded parts organizer and make a lens portfo
 
  
 <img align="right" src="images/LittleFolioCaseSmall.jpg" width="50%">
+
+A folio designed for this case keeps your components safe and secure.
 
 <hr width="100%">
 

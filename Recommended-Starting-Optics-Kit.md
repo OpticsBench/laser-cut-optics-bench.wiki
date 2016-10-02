@@ -80,6 +80,10 @@ You can mount the mirror on a ring, or simply glue flat magnets to the back of t
 
 The target ring (disk, actually) is for showing projected images and laser spots.
 
+<hr width="100%">
+
+<img align="right" src="images/TargetReticle.jpg" width="50%">
+
 You can also laser-print a reticle or other pattern, cut it out with a pair of scissors, and attach it to the target using magnets or glue.
 
 <hr width="100%">

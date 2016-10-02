@@ -1,4 +1,4 @@
-##About the optics bench
+#Laser cut optics bench
 
 If you want to do optics experiments, you'll need a system to hold and aim the various components. 
 
@@ -19,4 +19,4 @@ Although inexpensive, the system can make variety of interesting and subtle opti
 
 <hr width="100%">
 
-[[Overview]]
+Nect: [[Overview]]

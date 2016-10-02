@@ -76,7 +76,7 @@ We determined that 5.90 is a little too lose, so we made the hole a tiny bit sma
 
 <img align="right" src="images/RemoveMagnetSmall.jpg" width="50%">
 
-You should be able to push the magnet out using a rod or small screwdriver.
+You can recover the magnet by pushing with a rod or small screwdriver.
 
 <hr width="100%">
 
@@ -110,6 +110,7 @@ Notch width: 5.47mm
 
 We determined that 5.45 is a little too tight because the pieces were too difficult to assemble and would sometimes break.
 
+<hr width="100%">
 
 ##How to edit the files
 

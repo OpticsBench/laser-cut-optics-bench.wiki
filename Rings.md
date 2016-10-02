@@ -20,7 +20,9 @@ If the magnet sticks to the pliers and can be drawn out, then this hole is too b
 
 <hr width="100%">
 
-**Note: ** If all the magnets point in the same direction (all North-up or all North-down), they'll nest better in the case and you'll be able to stack multiple rings together on one ring holder.
+**Note:** If all the magnets point in the same direction (all North-up or all North-down), they'll nest better in the case and you'll be able to stack multiple rings together on one ring holder.
+
+<hr width="100%">
 
 ##Make your own rings!
 
@@ -36,7 +38,13 @@ The kit defines only a handful of rings, on purpose. Don't be afraid to modify t
 
 The target ring (disk, actually) is for showing projected images and laser spots.
 
-You can also laser-print a graticle or other pattern, cut it out with a pair of scissors, and attach it to the target using magnets or glue.
+<hr width="100%">
+
+<img align="right" src="images/TargetReticle.jpg" width="50%">
+
+You can also laser-print a reticle or other pattern, cut it out with a pair of scissors, and attach it to the target using magnets or glue.
+
+(A set of printable reticles is supplied with the project.)
 
 <hr width="100%">
 
@@ -80,6 +88,8 @@ Shine the laser directly on the target and adjust the beam so it hits dead cente
 
 The store-bought lasers are brighter, more reliable, and will save you time and money in the long run.
 
+<hr width="100%">
+
 ##Mirror rings
 
 <img align="right" src="images/Mirrors.jpg" width="50%">
@@ -115,3 +125,5 @@ The lens should firmly press into the hole and won't fall out.
 If the lens does fall out, cut a new ring with a smaller hole or dab some epoxy glue tn the inside of the ring.
 
 <hr width="100%">
+
+[[Holders]]

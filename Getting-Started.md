@@ -38,7 +38,7 @@ Download
 
 ##Acrylic
 
-<img align="right" src="images/Screws.jpg" width="50%">
+<img align="right" src="images/PeelPaper.jpg" width="50%">
 
 The designs should be cut from 1/4" cast acrylic, with paper backing.
  * The actual thickness (without paper) may vary
@@ -68,9 +68,9 @@ Search eBay for "M4 Black Steel Allen Socket Head Screw -button". About $5 for a
 
 <img align="right" src="images/DrillThreads.jpg" width="50%">
 
-You will need a 5mm or 10-32 screw tap, these are available at the local hardware store or on eBay.
+You will need a 5mm or 10-32 screw tap, from the local hardware store or on eBay.
 
-The holes can be quickly tapped using a screw gun: drill "forward" while holding the acrylic loosely, then drill "backward" to back the tap out again. Takes about 10 seconds per hole.
+The holes can be quickly tapped using a screw gun: drill "forward" while gripping the acrylic, then drill "backward" to back the tap out again. Takes a few seconds per hole.
 
 You can also thread the holes by hand using a tap holder. It's tedious and time consuming, but it does work.
 
@@ -96,17 +96,21 @@ The screws should be snug in their holes, with no perceptible wobble.
 
 <img align="right" src="images/Magnets.jpg" width="50%">
 
-The rings use 6mm x 6mm rare earth barrel magnets, which are pressed in using pliers (see image on right).
+The rings use 6mm x 6mm rare earth barrel magnets, which are pressed in using pliers.
 
 The 6mm magnets are thicker than the acrylic on purpose, so that the magnets may be pressed flush with one surface while sticking out about a half a millimeter from the other side. It's sometimes useful to have the magnets extend above the acrylic surface.
+
+Search eBay for "6 mm magnet cylinder". About $12 for a packet of 50. Consider getting 100, as these are cheaper at the bulk price.
+
+<hr width="100%">
+
+<img align="right" src="images/MagnetInstallRing.jpg" width="50%">
 
 1. Place magnet in on jaw of pliers
 2. Align magnet with hole in ring
 3. Press magnet into place with pliers
 
 The magnet should stick firmly in the hole as the pliers are removed. If it comes out with the pliers, or is knocked loose in usage, a drop of hot glue will fix it in place.
-
-Search eBay for "6 mm magnet cylinder". About $12 for a packet of 50. Consider getting 100, as these are cheaper at the bulk price.
 
 <hr width="100%">
 

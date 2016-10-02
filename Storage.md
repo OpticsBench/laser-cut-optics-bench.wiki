@@ -24,7 +24,7 @@ The holders won't get mixed or bounce around within the case, and the optics are
 
 #Lens Folios
 
-<img align="right" src="images/BigFolioSmall.jpg" width="50%">
+<img align="right" src="images/BigFolio1Small.jpg" width="50%">
 
 You can make a lens "folio" in the manner of shelves for component storage.
 
@@ -46,10 +46,12 @@ You will need foam sheets from the art store, posterboard for backing, and hardb
 
 <img align="right" src="images/BigFolio1Small.jpg" width="50%">
 
-1) Cut a piece of posterboard to use as backing.
-2) Cut a piece of thin foam to use as a "floor" to the well, and glue to the backing.
-3) Cut a piece of thick foam to make wells, with holes as needed for storage, and glue this piece to the floor.
-4) Cut a piece of thin foam to use as a "cover", but do not glue this to the folio.
-5) Cut hardboard sheets for top and bottom covers. (one set for several folio shelves)
+1. Cut a piece of posterboard to use as backing.
+2. Cut a piece of thin foam to use as a "floor" to the well, and glue to the backing.
+3. Cut a piece of thick foam to make wells, with holes as needed for storage, and glue this piece to the floor.
+4. Cut a piece of thin foam to use as a "cover", but do not glue this to the folio.
+5. Cut hardboard sheets for top and bottom covers. (one set for several folio shelves)
 
 You can design folio shelves with holes of different shapes and sizes as needed for your own optics.
+
+[[Lens Profiles]]
