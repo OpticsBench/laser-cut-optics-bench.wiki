@@ -48,10 +48,22 @@ The rods are cut from clear 1/2" acrylic for kid-strength (it's nigh impossible 
 
 <hr width="100%">
 
-#Example Configurations
-
-Check out the video to see how the profiles are used to explain basic optics.
+##Demonstration Video
 
 [![Using the lens profiles](http://img.youtube.com/vi/R8n7pp8a3U4/0.jpg)](https://youtu.be/R8n7pp8a3U4)
 
+##Galilean telescope
 
+<img align="right" src="images/GalileanTelescopeLayoutSmall.jpg" width="50%">
+
+<img align="right" src="images/GalileanTelescopeLaserSmall.jpg" width="50%">
+
+<hr width="100%">
+
+##Keplerian telescope
+
+<img align="right" src="images/KeplerianTelescopeLayoutSmall.jpg" width="50%">
+
+<img align="right" src="images/KeplerianTelescopeLaserSmall.jpg" width="50%">
+
+<hr width="100%">
