@@ -40,6 +40,10 @@ You'll need a set of line lasers to demonstrate ray tracing.
 
 The ones shown here are Harbor Freight Laser Marker, item 93242, $6.99 each ([link](http://www.harborfreight.com/laser-marker-93242.html "link")).
 
+<hr width="100%">
+
+<img align="right" src="images/LineLaserSmall.jpg" width="50%">
+
 You can also order line lasers on eBay, or buy line lens filters (also from eBay) and glue them to laser pointers available from the dollar store.
 
 Search eBay for "Laser Line Module".
