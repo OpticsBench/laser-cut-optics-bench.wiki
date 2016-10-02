@@ -88,9 +88,9 @@ You can also laser-print a reticle or other pattern, cut it out with a pair of s
 
 <hr width="100%">
 
-[[Rings]]
-
 [[Holders]]
+
+[[Rings]]
 
 [[Storage]]
 

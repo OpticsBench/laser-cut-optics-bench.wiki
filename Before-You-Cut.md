@@ -126,6 +126,8 @@ Continue adjusting and building until you get a good fit, then make note of the 
 
 This only needs to be done once, but when you get it right it will save you some grief and aggravation.
 
+<hr width="100%">
+
 ##Changing magnet holes
 
 <img align="right" src="images/ChangeMagnetHoles.jpg" width="50%">

@@ -68,7 +68,7 @@ The clamp holder can hold flat objects in the optical axis.
 
 Microscope slides, 35mm slides, film negatives, polarized filters, color filters, and so on can be easily grabbed and held using the clamp holders.
 
-The clamp holder can be a bit fiddly, so take care when you clamp something.
+The clamp holder can be a fiddly, so take care when you clamp something.
 
 Also, the clamp holder can be used two ways, which makes it more complicated than other holders.
 
@@ -134,7 +134,7 @@ Or set the holder on a book for the same effect.
 
 <img align="right" src="images/ClampThick1.jpg" width="50%">
 
-Clamping thick items is sometimes a problem. For example, a very thick piece of glass would wobble in the clamp (see image on right).
+Clamping thick items is sometimes a problem. For example, a very thick piece of glass would wobble in the clamp.
 
 <hr width="100%">
 
@@ -142,8 +142,8 @@ Clamping thick items is sometimes a problem. For example, a very thick piece of 
 
 A thick spacer (thicker than the component) can be used to properly align the clamp.
 
-For example, to clamp a thick piece of acrylic use a scrap piece in the clamp below the screws (see image).
+For example, to clamp a thick piece of acrylic use a scrap piece in the clamp below the screws.
 
 <hr width="100%">
 
-[[Storage]]
+[[Rings]]

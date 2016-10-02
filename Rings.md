@@ -44,7 +44,7 @@ The target ring (disk, actually) is for showing projected images and laser spots
 
 You can also laser-print a reticle or other pattern, cut it out with a pair of scissors, and attach it to the target using magnets or glue.
 
-(A set of printable reticles is supplied with the project.)
+A page of printable reticles is supplied with the project.
 
 <hr width="100%">
 
@@ -126,4 +126,4 @@ If the lens does fall out, cut a new ring with a smaller hole or dab some epoxy 
 
 <hr width="100%">
 
-[[Holders]]
+[[Storage]]
