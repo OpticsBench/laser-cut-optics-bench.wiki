@@ -6,7 +6,7 @@ To do optics experiments you need a way to hold the components (lenses, lasers, 
 
 Commercial holders are usually complex and expensive.
 
-If you have access to a laser cutter, you can make a pretty decent optics kit for around $50 which lets you make a wide variety of optical experiments, from basic principles all the way through college-level experiments. 
+If you have access to a laser cutter, you can make a pretty decent optics kit for around $50 which lets you perform a wide variety of optical experiments, from basic principles all the way through college-level experiments. 
 
 <hr width="100%">
 
@@ -14,9 +14,11 @@ If you have access to a laser cutter, you can make a pretty decent optics kit fo
 
 <img align="right" src="images/RingHolder1Small.jpg" width="50%">
 
-<img align="right" src="images/RingHolder2Small.jpg" width="50%">
-
 The kit uses holders with steel screws that mate to rings with embedded magnets. When you need a specific component, just grab a ring and a holder and *snap* - you've have a ready made optical holder.
+
+<hr width="100%">
+
+<img align="right" src="images/RingHolder2Small.jpg" width="50%">
 
 The rings can be "aimed" up/down left/right by adjusting the screws, so if the ring has a laser or mirror, it's easy to align it to the optical axis.
 
@@ -24,9 +26,11 @@ The rings can be "aimed" up/down left/right by adjusting the screws, so if the r
 
 <img align="right" src="images/YourOwnRingsSmall.jpg" width="50%">
 
-<img align="right" src="images/ClampHolderSmall.jpg" width="50%">
-
 You can design your own rings to mount the optics you have, and the project has designs that handle common components: lasers, lenses, mirrors, and so on.
+
+<hr width="100%">
+
+<img align="right" src="images/ClampHolderSmall.jpg" width="50%">
 
 For example, the clamp holder will hold flat optics such as filters, polarizers, film, or glass plates.
 
@@ -79,11 +83,14 @@ For about $15 you can get a Husky branded parts organizer and make a lens portfo
 
 <img align="right" src="images/CaseOpenSmall.jpg" width="50%">
 
-<img align="right" src="images/SuitcasePackedSmall.jpg" width="50%">
-
 Ring holders and clamp holders nest together alongside the folio.
 
 Extra storage bays in the front (near the handle) can hold non-flat items and extra hardware as needed.	
+
+<hr width="100%">
+
+<img align="right" src="images/SuitcasePackedSmall.jpg" width="50%">
+
 And the entire kit can be carried around or packed for storage.
 
 The holders won't get mixed or bounce around within the case, and the optics are protected in foam wells.
@@ -102,12 +109,15 @@ The lens profile set shown here can be used to demonstrate most of the basic pri
 
 <img align="right" src="images/BasicsDemoSmall.jpg" width="50%">
 
+Of course you can't do precision optics with these, but if you're careful you can show ray tracing through a 3-lens system, such as for a Newtonian telescope.
+
+<hr width="100%">
+
 <img align="right" src="images/LensProfileSetSmall.jpg" width="50%">
 
-Of course you can't do precision optics with these, but one of our team members demonstrated ray tracing through a 3-lens Newtonian telescope.	 
 The full set contains 16 profiles, and includes a selection of positive and negative lenses, prisms in several orientations, and alignment guides.
 
-The pieces all fit in a single case folio shelf.
+The pieces pack into a single folio shelf in the case.
 
 <hr width="100%">
 

@@ -3,12 +3,12 @@
 You can of course make as many holders and rings as you like. You can even come up with our own designs
 for rings and holders - it's only limited by your imagination!
 
-The following set of holders and mounts make a good start toward a hobbyist or educational optical bench:
+The following set of holders and mounts make a good beginning hobbyist or educational optical bench:
 
 <img align="right" src="images/StartingKit.jpg" width="50%">
 
 * 6 ring holders
-* 2 Adjustable lens holders
+* 2 Adjustable lens rings
 * 2 clamp holders
 * 1 Laser ring
 * 2 mirrors
@@ -27,11 +27,11 @@ quick and easy access.
 
 <hr width="100%">
 
-##Adjustable Lens Holders
+##Adjustable Lens Rings
 
 <img align="right" src="images/AdjRing1Small.jpg" width="50%">
 
-The adjustable lend holder will grab and hold a small lens (or any small, round component) in the optical axis.
+The adjustable lens ring will grab and hold a small lens (or any small, round component) in the optical axis.
 
 <hr width="100%">
 
@@ -56,7 +56,7 @@ grabbed and held using the clamp holders.
 
 <img align="right" src="images/BouncedLaser.jpg" width="50%">
 
-One of the most fun component to <del>play</del>experiment with!
+One of the most fun component to <del>play</del> experiment with!
 
 The screws on the holders can be adjusted to focus the laser and mirrors up/down and left/right as needed to put the laser spot exactly where you want it.
 
@@ -80,8 +80,18 @@ You can mount the mirror on a ring, or simply glue flat magnets to the back of t
 
 The target ring (disk, actually) is for showing projected images and laser spots.
 
-You can also laser-print a graticle or other pattern, cut it out with a pair of scissors, and attach it to the target using magnets or glue.
+You can also laser-print a reticle or other pattern, cut it out with a pair of scissors, and attach it to the target using magnets or glue.
 
 <hr width="100%">
 
-[[Ring Holder]]
+[[Rings]]
+
+[[Holders]]
+
+[[Storage]]
+
+[[Lens Profiles]]
+
+[[Where To Get Optics]]
+
+[[Exotic Rings]]

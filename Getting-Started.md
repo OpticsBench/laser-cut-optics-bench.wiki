@@ -10,6 +10,8 @@ Git is free, and runs on Windows, Linux, and Mac OSX. You can get it [here](http
 
 If you don't have git you can use the [web interface](https://github.com/OpticsBench/laser-cut-optics-bench) to view and download individual files. Find the button in the upper right that says "Clone or Download"
 
+<hr width="100%">
+
 ##Using the files
 
 **Note:** Read [[Before You Cut]] before cutting anything!
@@ -32,14 +34,20 @@ Download
 
 *Note:* The speed and power shown above are for our aging 80-watt cutter. The settings for your laser will be different.
 
+<hr width="100%">
+
 ##Acrylic
+
+<img align="right" src="images/Screws.jpg" width="50%">
 
 The designs should be cut from 1/4" cast acrylic, with paper backing.
  * The actual thickness (without paper) may vary
- * Cast acrylic cuts much better than extruded acrylic
- * The paper backing generally makes much nicer pieces
+ * Cast acrylic cuts better than extruded acrylic
+ * Paper backed acrylic generally makes nicer pieces
 
 Once the pieces are cut, peel off the paper backing for a perfect piece.
+
+<hr width="100%">
 
 ##Screws
 
@@ -74,7 +82,7 @@ Search eBay for "M4 tap", about $1 each.
 
 We recommend the screws noted above, but in reality any size screw will do, so long as they're regular steel and not stainless steel.
 
-If you already have screws you want to use, you don't even need to change the [screw hole sizes in the files - just use the appropriate tap, and the tap will ream out the smaller hole to the correct size.
+If you already have screws you want to use, you don't even need to change the screw hole sizes in the files - just use the appropriate tap, and the tap will ream out the smaller hole to the correct size.
 
 (I personally use 10-24 x 1/2" screws from Harbor Freight. Works fine.)
 
@@ -85,6 +93,8 @@ The screws should be snug in their holes, with no perceptible wobble.
 <hr width="100%">
 
 ##Magnets
+
+<img align="right" src="images/Magnets.jpg" width="50%">
 
 The rings use 6mm x 6mm rare earth barrel magnets, which are pressed in using pliers (see image on right).
 
@@ -98,9 +108,10 @@ The magnet should stick firmly in the hole as the pliers are removed. If it come
 
 Search eBay for "6 mm magnet cylinder". About $12 for a packet of 50. Consider getting 100, as these are cheaper at the bulk price.
 
+<hr width="100%">
+
 ##What should I make?
 
 Read [[Before You Cut]] before doing anything!
 
-[[Recommended Starting Optics Kit]]
-
+See [[Recommended Starting Optics Kit]]
