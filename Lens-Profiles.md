@@ -36,7 +36,7 @@ The profiles are cut from clear 1/2" acrylic for kid-strength.
 
 <img align="right" src="images/BasicsDemoSmall.jpg" width="50%">
 
-You'll need a set of line lasers to demonstrate ray tracing.
+You can use line lasers to demonstrate ray tracing.
 
 The ones shown here are Harbor Freight Laser Marker, item 93242, $6.99 each ([link](http://www.harborfreight.com/laser-marker-93242.html "link")).
 
