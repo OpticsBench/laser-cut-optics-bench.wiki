@@ -34,15 +34,27 @@ The profiles are cut from clear 1/2" acrylic for kid-strength.
 
 <hr width="100%">
 
+<img align="right" src="images/BasicsDemoSmall.jpg" width="50%">
+
+You'll need a set of line lasers to demonstrate ray tracing.
+
+The ones shown here are Harbor Freight Laser Marker, item 93242, $6.99 each ([link](http://www.harborfreight.com/laser-marker-93242.html "link")).
+
+You can also order line lasers on eBay, or buy line lens filters (also from eBay) and glue them to laser pointers available from the dollar store.
+
+Search eBay for "Laser Line Module".
+
+<hr width="100%">
+
 #Alignment rods
 
 <img align="right" src="images/GalileanTelescopeLayoutSmall.jpg" width="50%">
 
-The alignment rods can help keep everything in line. This is sometimes useful when dealing with more than two lens profiles.
+The alignment rods can keep everything in line. This is sometimes useful when dealing with more than two lens profiles.
 
 Each rod has two magnet holes that should be modified to suit your laser, as described in [[Before You Cut]].
 
-The rods are cut from clear 1/2" acrylic for kid-strength (it's nigh impossible to break one).
+The rods are cut from clear 1/2" acrylic for kid-strength.
 
 **NOTE:** Using 1/4" clear acrylic hasn't been tried, but would probably also work.
 
@@ -51,6 +63,8 @@ The rods are cut from clear 1/2" acrylic for kid-strength (it's nigh impossible 
 ##Demonstration Video
 
 [![Using the lens profiles](http://img.youtube.com/vi/R8n7pp8a3U4/0.jpg)](https://youtu.be/R8n7pp8a3U4)
+
+<hr width="100%">
 
 ##Galilean telescope
 
