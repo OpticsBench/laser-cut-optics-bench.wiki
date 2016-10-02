@@ -50,7 +50,11 @@ The rods are cut from clear 1/2" acrylic for kid-strength (it's nigh impossible 
 
 ##Demonstration Video
 
+<p align="center">
+
 [![Using the lens profiles](http://img.youtube.com/vi/R8n7pp8a3U4/0.jpg)](https://youtu.be/R8n7pp8a3U4)
+
+</p>
 
 ##Galilean telescope
 

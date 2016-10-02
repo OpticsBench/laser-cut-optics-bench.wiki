@@ -23,4 +23,8 @@ Next: [[Overview]]
 
 ###Demonstration Video
 
+<p align="center">
+
 [![Laser cut optics bench](http://img.youtube.com/vi/n-c1HQImycg/0.jpg)](https://www.youtu.be/n-c1HQImycg)
+
+</p>
