@@ -12,13 +12,13 @@ The lens profile set can demonstrate most of the basic principles of optics: pos
 
 The full set contains 16 profiles, and includes a selection of positive and negative lenses, prisms in several orientations, and alignment guides.
 
+Of course you can't do precision optics with these, but one of our team members demonstrated ray tracing through a 3-lens Newtonian telescope.	 
+
 <hr width="100%">
 
 <img align="right" src="images/CaseClosed2Small.jpg" width="50%">
 
 The pieces fit in a single case folio shelf.
-
-Of course you can't do precision optics with these, but one of our team members demonstrated ray tracing through a 3-lens Newtonian telescope.	 
 
 <hr width="100%">
 
