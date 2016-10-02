@@ -24,11 +24,11 @@ Of course you can't do precision optics with these, but one of our team members 
 
 ##Construction
 
-<img align="right" src="images/BasicsKit2Small.jpg" width="50%">
+<img align="right" src="images/BasicsKitSmall.jpg" width="50%">
 
 Each profile has two magnet holes that should be modified to suit your laser, as described in [[Before You Cut]].
 
-The profiles are cut from clear 1/2" acrylic for kid-strength (it's nigh impossible to break one).
+The profiles are cut from clear 1/2" acrylic for kid-strength.
 
 **NOTE:** Using 1/4" clear acrylic hasn't been tried, but would probably also work.
 
@@ -53,3 +53,5 @@ The rods are cut from clear 1/2" acrylic for kid-strength (it's nigh impossible 
 Check out the video to see how the profiles are used to explain basic optics.
 
 [![Using the lens profiles](http://img.youtube.com/vi/R8n7pp8a3U4/0.jpg)](https://youtu.be/R8n7pp8a3U4)
+
+

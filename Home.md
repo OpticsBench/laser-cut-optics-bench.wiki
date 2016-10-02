@@ -20,3 +20,5 @@ Although inexpensive, the system can make variety of interesting and subtle opti
 <hr width="100%">
 
 Next: [[Overview]]
+
+Video: [![Laser cut optics bench](http://img.youtube.com/vi/n-c1HQImycg/0.jpg)](https://www.youtu.be/n-c1HQImycg)
