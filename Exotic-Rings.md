@@ -38,13 +38,13 @@ Use the one that fits the type you have.
 
 #Rotator Ring
 
-<img align="right" src="images/PolarizorRing1Small.jpg" width="50%">
+<img align="right" src="images/PolarizerRing1Small.jpg" width="50%">
 
 The rotator ring allows the component to be rotated. This is normally used for polarized filters, but the project has an extra ring you can modify for other optics.
 
 <hr width="100%">
 
-<img align="right" src="images/PolarizorRing2Small.jpg" width="50%">
+<img align="right" src="images/PolarizerRing1Small.jpg" width="50%">
 
 The lines on the outer edge are in 5-degree increments.
 
