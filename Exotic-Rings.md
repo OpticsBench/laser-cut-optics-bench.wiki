@@ -4,7 +4,7 @@
 
 The shelf ring is for holding things horizontally in the optical axis, in the manner of a small table.
 
-Variations of the shelf will hold prisms, cuvettes, and other small objects.
+Shelf variations can hold prisms, cuvettes, and other small objects.
 
 <hr width="100%">
 
@@ -30,7 +30,7 @@ The cuvette ring is a variation of the shelf ring for holding cuvettes.
 
 <img align="right" src="images/CuvetteTypes.jpg" width="50%">
 
-The cuvette shelf has inserts for square and "H" style cuvettes.
+The design has inserts for square and "H" style cuvettes.
 
 Use the one that fits the type you have.
 
@@ -44,7 +44,7 @@ The rotator ring allows the component to be rotated. This is normally used for p
 
 <hr width="100%">
 
-<img align="right" src="images/PolarizerRing1Small.jpg" width="50%">
+<img align="right" src="images/PolarizerRing2Small.jpg" width="50%">
 
 The lines on the outer edge are in 5-degree increments.
 
@@ -74,7 +74,7 @@ You will have to set the laser to "etch" the inner ring to make an insert for th
 
 <hr width="100%">
 
-<img align="right" src="images/EtchedInsert1.jpg" width="50%">
+<img align="right" src="images/EtchedInsert2.jpg" width="50%">
 
 For example, for our system from Rabbit Laser, we set the inner circle color to red. Then we set the red color to etch, so that the laser etches out the inside of the red inner circle.
 
