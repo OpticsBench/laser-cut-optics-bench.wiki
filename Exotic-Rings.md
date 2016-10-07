@@ -58,7 +58,7 @@ Just tighten one of the screws to set and keep a specific rotation.
 
 The rotator is somewhat special because the edge lines are etched, not cut. These have to be selected and changed by hand in your own local copy.
 
-For example, for our system from Rabbit Laser, we select all the degree lines and turn them red. Then we set the red color to 35% power, so that the lines are not cut all the way through the ring.
+For example, for our system from Rabbit Laser, we select all the degree lines and turn them green. Then we set the green color to 35% power, so that the lines are not cut all the way through the ring.
 
 <hr width="100%">
 
@@ -66,11 +66,17 @@ For example, for our system from Rabbit Laser, we select all the degree lines an
 
 You can cut out polarized inserts for the rotation disk.
 
-<img align="right" src="images/EtchedInsert.jpg" width="50%">
+<hr width="100%">
+
+<img align="right" src="images/EtchedInsert1.jpg" width="50%">
 
 You will have to set the laser to "etch" the inner ring to make an insert for the polarizer disk, the polarized filter can be glued snugly within the etched depression.
 
-For example, for our system from Rabbit Laser, we set the inner circle color to blue. Then we set the blue color to etch, so that the laser etches out the inside of the blue inner circle.
+<hr width="100%">
+
+<img align="right" src="images/EtchedInsert1.jpg" width="50%">
+
+For example, for our system from Rabbit Laser, we set the inner circle color to red. Then we set the red color to etch, so that the laser etches out the inside of the red inner circle.
 
 <hr width="100%">
 
@@ -100,7 +106,7 @@ The screws can be 4-40 x 1/2" or M3x12, and the spring comes from a ball point p
 
 <hr width="100%">
 
-<img align="right" src="images/PawlDrill.jpg" width="50%">
+<img align="right" src="images/PawlDrill1.jpg" width="50%">
 
 You will need to drill a pocket in the side of the pawl and retaining block to hold the spring, as shown in the image at right.
 
