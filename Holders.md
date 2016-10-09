@@ -46,6 +46,12 @@ The process only takes a few seconds per hole.
 
 <hr width="100%">
 
+<img align="right" src="images/InstallScrewsSmall.jpg" width="50%">
+
+The screws should install easily.
+
+<hr width="100%">
+
 ###Optional base magnets
 
 <img align="right" src="images/MagnetHolder.jpg" width="50%">
@@ -97,12 +103,6 @@ If you have trouble with the slot hole sizes, a quick dab of hot glue (or epoxy)
 The middle piece has 4 threaded holes, all other holes and slots are clearance holes. The screw bodies should slide easily through all other holes and slots.
 
 With the tap chucked in a drill gun, drill quickly in/out to thread the holes. The threading process only takes a few seconds for each hole.
-
-<hr width="100%">
-
-<img align="right" src="images/InstallScrewsSmall.jpg" width="50%">
-
-The screws should install easily.
 
 <hr width="100%">
 
