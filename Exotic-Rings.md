@@ -104,14 +104,14 @@ The selector ring has three magnet holes that should be modified to suit your la
 
 The screws can be 4-40 x 1/2" or M3x12, and the spring comes from a ball point pen.
 
+You will need to drill a pocket in the side of the pawl and retaining block to hold the spring, as shown in the image at right.
+
 <hr width="100%">
 
 <img align="right" src="images/PawlDrill1.jpg" width="50%">
 
-You will need to drill a pocket in the side of the pawl and retaining block to hold the spring, as shown in the image at right.
+The pocket holes can be easily drilled by clamping the piece (pawl or retaining block) to a larger piece of acrylic or wood, then using the larger piece as a brace for the drill.
 
 <img align="right" src="images/PawlDrill2.jpg" width="50%">
-
-The pocket holes can be easily drilled by clamping the piece (pawl or retaining block) to a larger piece of acrylic or wood, then using the larger piece as a brace for the drill.
 
 <hr width="100%">

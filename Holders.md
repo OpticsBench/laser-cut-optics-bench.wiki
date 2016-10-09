@@ -100,6 +100,12 @@ With the tap chucked in a drill gun, drill quickly in/out to thread the holes. T
 
 <hr width="100%">
 
+<img align="right" src="images/InstallScrewsSmall.jpg" width="50%">
+
+The screws should install easily.
+
+<hr width="100%">
+
 ###Clamping large objects
 
 <img align="right" src="images/ClampBig1.jpg" width="50%">
